@@ -350,9 +350,25 @@ def zone(raw: dict) -> str:
     return raw.get("_zone") or zone_guess(raw)[0]
 
 
+# Venues that sources spell in ways the generic rules can't join: accent-free pattern → one key
+VENUE_ALIASES = [
+    (r"\bhot ?five\b", "hot five"),
+    (r"\bferro bar\b|^ferro$", "ferro bar"),
+    (r"\bm\.?\s?ou\.?\s?co\b|\bmouco\b", "mouco"),
+    (r"\bmaus habitos\b", "maus habitos"),
+    (r"\bcoliseu\b.*\bporto\b|\bcoliseu ageas\b", "coliseu"),
+    (r"\bsuper bock arena\b|\bpavilhao rosa mota\b", "super bock arena"),
+    (r"\brivoli\b", "rivoli"),
+]
+
+
 def venue_key(v: str) -> str:
     """'TEATRO SÁ DA BANDEIRA - Sala Principal', 'Teatro Sá Da Bandeira | Sala Estudio Latino | Porto' → 'teatro sa da bandeira'"""
-    v = re.split(r"\s[-–|]\s|\(|,", deaccent(v or ""))[0]
+    full = deaccent(v or "")
+    for pattern, key in VENUE_ALIASES:
+        if re.search(pattern, full):
+            return key
+    v = re.split(r"\s[-–|]\s|\(|,", full)[0]
     return norm_venue(v)
 
 
