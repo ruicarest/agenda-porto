@@ -76,3 +76,11 @@ The ingest reads the service key from `~/.config/agenda-porto/supabase.env` (`SU
 
 - **"Today" means today.** A source that gives a start→end range gets expanded to its real session days wherever the data allows. Exhibitions and seasons without known days are listed separately as running ("a decorrer"). For a short window (today, tomorrow, a weekend) that list holds only exhibitions.
 - **Area.** A postal code of 4000–4399 means the Porto municipality; otherwise coordinates decide (within 7 km of Aliados counts as Porto, within 22 km as Grande Porto). BOL's "Porto" locality means the district, so it is never trusted on its own. A ticketing site's venue name with no address is matched against what other sources know about the same venue (`place_venues`), which also builds the `venues` table.
+
+## Languages
+
+All of the page's copy is in `l10n/pt.js` and `l10n/en.js` (same keys; a key missing in English falls back to
+Portuguese). Static text is marked with `data-i18n`, `data-i18n-html` or `data-i18n-attr`; dynamic text goes through
+`t(key, vars)`. Plurals are `{one, other}` objects. Event data from the database (titles, venues, sources) is never
+translated; category names are UI copy keyed by id (`cat.<id>`), with the database label as fallback.
+The visitor picks the language in the footer; it is remembered under `livez.lang` (shared with livez.art), and `?lang=pt|en` sets it from a link.
