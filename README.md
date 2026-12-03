@@ -1,5 +1,7 @@
 # Agenda Porto
 
+> **Moved (December 2026).** This project now lives in the Livez repo, [ruicarest/cartaz](https://github.com/ruicarest/cartaz): the ingest in [`agenda/`](https://github.com/ruicarest/cartaz/tree/main/agenda) (with this repo's full history) and the page in [`eventos/`](https://github.com/ruicarest/cartaz/tree/main/eventos), served at https://livez.art/eventos/. This repo is archived.
+
 Every event in Porto in one place: concerts, theatre, comedy, cinema, exhibitions and more. You can filter by date, category, area, free entry and family-friendly.
 
 - `ingest.py` collects events from every source, normalizes them, assigns categories and areas, merges duplicates, and writes `data/events.json`. It uses only the Python standard library.
