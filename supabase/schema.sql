@@ -168,3 +168,23 @@ as $$
 $$;
 revoke all on function public.agenda_feed() from public;
 grant execute on function public.agenda_feed() to anon, authenticated, service_role;
+
+-- ---------------------------------------------------------------- favourites (signed-in Livez users)
+-- One row per (user, event). Lives in public so the page can use it directly through the API;
+-- RLS keeps every user to their own rows. No FK to agenda.events: a favourite survives an event
+-- leaving the feed (the page simply doesn't show it).
+create table if not exists public.agenda_favorites (
+  user_id    uuid not null default auth.uid() references auth.users(id) on delete cascade,
+  event_id   text not null,
+  created_at timestamptz not null default now(),
+  primary key (user_id, event_id)
+);
+alter table public.agenda_favorites enable row level security;
+drop policy if exists "own favorites: read" on public.agenda_favorites;
+drop policy if exists "own favorites: add" on public.agenda_favorites;
+drop policy if exists "own favorites: remove" on public.agenda_favorites;
+create policy "own favorites: read" on public.agenda_favorites for select to authenticated using (user_id = auth.uid());
+create policy "own favorites: add" on public.agenda_favorites for insert to authenticated with check (user_id = auth.uid());
+create policy "own favorites: remove" on public.agenda_favorites for delete to authenticated using (user_id = auth.uid());
+revoke all on public.agenda_favorites from anon;
+grant select, insert, delete on public.agenda_favorites to authenticated;
