@@ -432,6 +432,11 @@ def normalize(raw: dict) -> dict | None:
     price = raw.get("price")
     if isinstance(price, str):
         price = price.strip() or None
+    try:
+        if price is not None and float(str(price).replace(",", ".")) >= 5000:  # BOL writes 9999 for "no price"
+            price = None
+    except ValueError:
+        pass
     run = bool(end and (end.date() - start.date()).days >= 1)
     ev = {
         "title": raw["title"],
