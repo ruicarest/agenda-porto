@@ -54,6 +54,7 @@ Sometimes a source breaks or comes back empty. When that happens it keeps its ev
 | Matosinhos, Maia, Valongo, Santo Tirso, Trofa; iPorto (AMP agenda, also Gondomar) | municipal agenda HTML plus event pages (`sources/amp_norte.py`) |
 | Póvoa de Varzim, Vila do Conde, Espinho, Santa Maria da Feira, S. João da Madeira, Oliveira de Azeméis, Arouca | WP REST, Bondlayer, BOL partner pages, JSON or HTML (`sources/amp_outer.py`) |
 | Agenda Cultural Porto, Culturgest Porto | the site's "load more" endpoint with per-card schema.org Event; Culturgest homepage cards (`sources/extra_porto.py`) |
+| The Last Seat (Ferro, Plano B and other comedy nights), Hot Five, DICE, MATO (bars' gigs and DJ nights) | /explore + event pages; Hot Five /shows/ with times from Fever; DICE venue pages' `__NEXT_DATA__`; MATO venue pages + schema.org Event (`sources/small_venues.py`) |
 | Juntas de freguesia (Paranhos, Ramalde, Centro Histórico, Aldoar/Foz/Nevogilde, Lordelo/Massarelos, Senhora da Hora) | each junta site's agenda (`sources/juntas.py`); most list little |
 
 Not used: Blueticket (queue-it waiting room), Viral Agenda (403), Shotgun (Vercel challenge), FNAC (403), festivais.pt (abandoned since 2024), Teatro dos Plebeus Avintenses (no programme on its site), Gondomar council (no agenda; covered via iPorto). Lisbon and other cities from the original source map are out of scope.

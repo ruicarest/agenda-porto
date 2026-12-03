@@ -158,6 +158,12 @@ SOURCES = {
     "Serralves": lambda: __import__("sources.bondlayer", fromlist=["x"]).serralves(),
     "Maus Hábitos": lambda: __import__("sources.bondlayer", fromlist=["x"]).maushabitos(),
     "Batalha Centro de Cinema": lambda: __import__("sources.bondlayer", fromlist=["x"]).batalha(),
+    # small venues (bars, clubs, comedy nights) with no machine-readable agenda of their own
+    "The Last Seat": lambda: _adapter("small_venues", "lastseat"),
+    "Hot Five": lambda: _adapter("small_venues", "hotfive"),
+    "DICE": lambda: _adapter("small_venues", "dice_porto", discover=False),  # discovery = ~33 MB of sitemaps
+    # MATO lists bars' Instagram-announced gigs (Ferro Bar's concerts and DJ nights come from here)
+    "MATO": lambda: _adapter("small_venues", "mato_porto"),
     # the city's cultural agenda; venues we already read directly are skipped there to avoid doubles
     "Agenda Porto (CMP)": lambda: __import__("sources.bondlayer", fromlist=["x"]).agendaporto(exclude_direct=True),
     # Grande Porto municipalities

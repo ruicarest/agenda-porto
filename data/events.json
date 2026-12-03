@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T14:47:12+00:00",
+ "generated_at": "2026-12-03T17:00:31+00:00",
  "region": "Porto",
  "categories": [
   {
@@ -133,6 +133,26 @@
    "raw": 50,
    "fetched_at": "2026-12-03T14:29:05",
    "kept": 49
+  },
+  "The Last Seat": {
+   "raw": 29,
+   "fetched_at": "2026-12-03T17:00:31",
+   "kept": 29
+  },
+  "Hot Five": {
+   "raw": 14,
+   "fetched_at": "2026-12-03T17:00:31",
+   "kept": 14
+  },
+  "DICE": {
+   "raw": 6,
+   "fetched_at": "2026-12-03T17:00:31",
+   "kept": 6
+  },
+  "MATO": {
+   "raw": 35,
+   "fetched_at": "2026-12-03T17:00:31",
+   "kept": 35
   },
   "Agenda Porto (CMP)": {
    "raw": 627,
@@ -4486,30 +4506,6 @@
    "id": "2026-12-03-igreja-do-carmo-casa-escondida"
   },
   {
-   "title": "Janeiro — Reticências: Uma Nova Versão de Nós",
-   "category": "musica",
-   "start": "2026-12-03T00:00",
-   "start_date": "2026-12-03",
-   "end_date": "2026-12-04",
-   "has_time": false,
-   "times": [],
-   "venue": "HOTFIVE UPTOWN",
-   "city": "Porto",
-   "zone": "porto",
-   "venue_id": "hotfive-uptown",
-   "free": false,
-   "family": false,
-   "image": "https://agendaculturalporto.org/wp-content/uploads/2026/11/cartaz159454_grande.jpg",
-   "links": [
-    {
-     "source": "Agenda Cultural Porto",
-     "url": "https://agendaculturalporto.org/eventos/janeiro-reticencias-uma-nova-versao-de-nos/",
-     "price": null
-    }
-   ],
-   "id": "2026-12-03-janeiro-reticencias-uma-nova-versao-de-nos-hotfive-uptown"
-  },
-  {
    "title": "MNRA",
    "category": "festas",
    "start": "2026-12-03T00:00",
@@ -6090,10 +6086,10 @@
    "end_date": null,
    "has_time": true,
    "times": [],
-   "venue": "Hot Five Jazz & Blues",
+   "venue": "Hot Five Jazz & Blues Club",
    "city": "Porto",
    "zone": "porto",
-   "venue_id": "hot-five-jazz-blues",
+   "venue_id": "hot-five",
    "free": false,
    "family": false,
    "image": "https://img.bol.pt/producao/imagens/espectaculos/cartaz159454.jpg?v=2",
@@ -6102,6 +6098,16 @@
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/185434-janeiro_reticencias_uma_nova_versao_de_nos-hot_five_jazz_blues/",
      "price": "25"
+    },
+    {
+     "source": "Hot Five",
+     "url": "https://hotfive.pt/shows/",
+     "price": null
+    },
+    {
+     "source": "Agenda Cultural Porto",
+     "url": "https://agendaculturalporto.org/eventos/janeiro-reticencias-uma-nova-versao-de-nos/",
+     "price": null
     }
    ],
    "id": "2026-12-03-janeiro-reticencias-uma-nova-versao-de-nos"
@@ -6493,7 +6499,7 @@
    "venue": "Teatro Rivoli",
    "city": "Porto",
    "zone": "porto",
-   "venue_id": "tmp-rivoli",
+   "venue_id": "rivoli",
    "free": false,
    "family": false,
    "image": "https://img.bol.pt/producao/imagens/espectaculos/cartaz156638.jpg?v=2",
@@ -6574,6 +6580,32 @@
    "id": "2026-12-03-epic-elvis-presley-in-concert"
   },
   {
+   "title": "Mais uma Noite de Stand up - 03 Dez",
+   "category": "comedia",
+   "start": "2026-12-03T22:00",
+   "start_date": "2026-12-03",
+   "end_date": null,
+   "has_time": true,
+   "times": [
+    "22:00"
+   ],
+   "venue": "R. de José Falcão 137, 4050-215 Porto",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "r-de-jose-falcao-137",
+   "free": false,
+   "family": false,
+   "image": "http://thelastseat.com/ContentImages/ImagesLayout/5492-thumbnailwtpkn05112026.png",
+   "links": [
+    {
+     "source": "The Last Seat",
+     "url": "https://thelastseat.com/xdroo",
+     "price": 8.0
+    }
+   ],
+   "id": "2026-12-03-mais-uma-noite-de-stand-up-03-dez"
+  },
+  {
    "title": "Quiz Night no CastleRock",
    "category": "festas",
    "start": "2026-12-03T22:00",
@@ -6598,6 +6630,58 @@
     }
    ],
    "id": "2026-12-03-quiz-night-no-castlerock"
+  },
+  {
+   "title": "Underground Showcase",
+   "category": "musica",
+   "start": "2026-12-03T22:00",
+   "start_date": "2026-12-03",
+   "end_date": null,
+   "has_time": true,
+   "times": [
+    "22:00"
+   ],
+   "venue": "Plano B",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "plano-b",
+   "free": false,
+   "family": false,
+   "image": "https://mato.s3.us-east-1.amazonaws.com/instagram/post-image/428f15086a1bf3f5f0b218b5324954933be38eaad38d1c1673ef089c69d8f1b2-original.webp",
+   "links": [
+    {
+     "source": "MATO",
+     "url": "https://ma.to/event/underground-showcase-03-dec-2026",
+     "price": null
+    }
+   ],
+   "id": "2026-12-03-underground-showcase"
+  },
+  {
+   "title": "Neither-Neither DJ Set",
+   "category": "musica",
+   "start": "2026-12-03T23:00",
+   "start_date": "2026-12-03",
+   "end_date": null,
+   "has_time": true,
+   "times": [
+    "23:00"
+   ],
+   "venue": "Ferro",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "ferro-bar",
+   "free": true,
+   "family": false,
+   "image": "https://mato.s3.us-east-1.amazonaws.com/instagram/post-image/984d4c0bb11266d72f3a89b710a565f9829aa3f861a9446a25c9cb762bd4fbed-original.webp",
+   "links": [
+    {
+     "source": "MATO",
+     "url": "https://ma.to/event/neither-neither-03-dec-2026",
+     "price": 0
+    }
+   ],
+   "id": "2026-12-03-neither-neither-dj-set"
   },
   {
    "title": "Mannara + Reu.ven + St.Punk!",
@@ -6674,6 +6758,30 @@
    "id": "2026-12-04-26-a-exposicao-presepios-de-portugal"
   },
   {
+   "title": "ALFONSVS: All Night",
+   "category": "festas",
+   "start": "2026-12-04T00:00",
+   "start_date": "2026-12-04",
+   "end_date": null,
+   "has_time": false,
+   "times": [],
+   "venue": "Ferro",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "ferro-bar",
+   "free": false,
+   "family": false,
+   "image": "https://mato.s3.us-east-1.amazonaws.com/instagram/post-image/e42f21e5a0aaa2b2de39f8340e8f3b78b0857ad29675f88ceb67890ff14f72b4-original.webp",
+   "links": [
+    {
+     "source": "MATO",
+     "url": "https://ma.to/event/alfonsvs-all-night-04-dec-2026",
+     "price": null
+    }
+   ],
+   "id": "2026-12-04-alfonsvs-all-night"
+  },
+  {
    "title": "Christmas Wine Tasting",
    "category": "comida",
    "start": "2026-12-04T00:00",
@@ -6708,7 +6816,7 @@
    "venue": "TMP-Rivoli",
    "city": "Porto",
    "zone": "porto",
-   "venue_id": "tmp-rivoli",
+   "venue_id": "rivoli",
    "free": false,
    "family": false,
    "image": "https://img.bol.pt/producao/imagens/espectaculos/cartaz156684.jpg?v=2",
@@ -6732,7 +6840,7 @@
    "venue": "Teatro Rivoli",
    "city": "Porto",
    "zone": "porto",
-   "venue_id": "teatro-rivoli",
+   "venue_id": "rivoli",
    "free": false,
    "family": true,
    "image": "https://agendaculturalporto.org/wp-content/uploads/2026/07/cartaz156684_grande.jpg",
@@ -7063,6 +7171,30 @@
    "id": "2026-12-04-osmose-de-lia-sabela"
   },
   {
+   "title": "Plano B Weekly Program: Fri 4",
+   "category": "festas",
+   "start": "2026-12-04T00:00",
+   "start_date": "2026-12-04",
+   "end_date": null,
+   "has_time": false,
+   "times": [],
+   "venue": "Plano B",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "plano-b",
+   "free": false,
+   "family": false,
+   "image": "https://mato.s3.us-east-1.amazonaws.com/instagram/post-image/d1a515c92134e2f1642bf67a5defba14bdee3b3172c03dcd65ac803151065faf-original.webp",
+   "links": [
+    {
+     "source": "MATO",
+     "url": "https://ma.to/event/plano-b-weekly-program-fri-4-04-dec-2026",
+     "price": null
+    }
+   ],
+   "id": "2026-12-04-plano-b-weekly-program-fri-4"
+  },
+  {
    "title": "Postais de Natal Pop-Up e 3D",
    "category": "musica",
    "start": "2026-12-04T00:00",
@@ -7379,7 +7511,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169716-atividade_sazonal_pc_dia-mhnc_up_polo_central/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-04-atividade-sazonal-pc-dia"
@@ -7405,7 +7537,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169710-kit_1_a_vida_do_jardim-galeria_da_biodiversidade/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-04-kit-1-a-vida-do-jardim"
@@ -8472,6 +8604,32 @@
    "id": "2026-12-04-joana-quelhas-apresenta-destino-infernal-novo-capitulo-de-uma-saga-en"
   },
   {
+   "title": "Portugal in Paradise Cocktails",
+   "category": "comida",
+   "start": "2026-12-04T19:00",
+   "start_date": "2026-12-04",
+   "end_date": null,
+   "has_time": true,
+   "times": [
+    "19:00"
+   ],
+   "venue": "Bon Vivants",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "bon-vivants",
+   "free": false,
+   "family": false,
+   "image": "https://mato.s3.us-east-1.amazonaws.com/instagram/post-image/f8b5f27ee95655164abaee39534b3e517e6d238fc1dfcce238323fdc1338fe78-original.webp",
+   "links": [
+    {
+     "source": "MATO",
+     "url": "https://ma.to/event/portugal-in-paradise-cocktails-04-dec-2026",
+     "price": null
+    }
+   ],
+   "id": "2026-12-04-portugal-in-paradise-cocktails"
+  },
+  {
    "title": "Sextas às Sete 2026/2027",
    "category": "musica",
    "start": "2026-12-04T19:00",
@@ -8700,11 +8858,16 @@
    "venue": "M.Ou.Co. - JAM Porto",
    "city": "Porto",
    "zone": "porto",
-   "venue_id": "m-ou-co",
+   "venue_id": "mouco",
    "free": false,
    "family": false,
-   "image": "https://img.bndlyr.com/snmlouf5g8jmtqva/_assets/00778653ebe64a1ba7a7571095c22aea.webp?fit=fill&w=800",
+   "image": "https://mato.s3.us-east-1.amazonaws.com/instagram/post-image/1892852400db1a67075ae80ed9f1d85f6935bfdf34c57e4b12702b09bff33b0a-original.webp",
    "links": [
+    {
+     "source": "MATO",
+     "url": "https://ma.to/event/post-saudade-04-dec-2026",
+     "price": null
+    },
     {
      "source": "Agenda Porto",
      "url": "https://www.agenda-porto.pt/evento/jam-porto-post-saudade/",
@@ -9548,6 +9711,32 @@
    "id": "2026-12-04-nos"
   },
   {
+   "title": "Roberto Correia - Caldo Verde - Gaia (M18 International)",
+   "category": "comedia",
+   "start": "2026-12-04T21:30",
+   "start_date": "2026-12-04",
+   "end_date": null,
+   "has_time": true,
+   "times": [
+    "21:30"
+   ],
+   "venue": "R. Fonte Velha 33, 4430-207 Vila Nova de Gaia",
+   "city": "Vila Nova de Gaia",
+   "zone": "metro",
+   "venue_id": "r-fonte-velha-33",
+   "free": false,
+   "family": false,
+   "image": "http://thelastseat.com/ContentImages/ImagesLayout/5379-thumbnaileklua03102026.jpeg",
+   "links": [
+    {
+     "source": "The Last Seat",
+     "url": "https://thelastseat.com/xrioi",
+     "price": 10.0
+    }
+   ],
+   "id": "2026-12-04-roberto-correia-caldo-verde-gaia-m18-international"
+  },
+  {
    "title": "THE HUNGER GAMES - AMANHECER NA CEIFA",
    "category": "cinema",
    "start": "2026-12-04T21:30",
@@ -9721,6 +9910,32 @@
    "times": [
     "22:00"
    ],
+   "venue": "rca_porto",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "rca-porto",
+   "free": false,
+   "family": false,
+   "image": "https://mato.s3.us-east-1.amazonaws.com/instagram/post-image/229dcf205b20ec1d5506764088c84304bba345a0edf14565c3bdc2423b4dbbf3-original.webp",
+   "links": [
+    {
+     "source": "MATO",
+     "url": "https://ma.to/event/will-samson-live-04-dec-2026",
+     "price": null
+    }
+   ],
+   "id": "2026-12-04-will-samson-rca-porto"
+  },
+  {
+   "title": "Will Samson",
+   "category": "musica",
+   "start": "2026-12-04T22:00",
+   "start_date": "2026-12-04",
+   "end_date": null,
+   "has_time": true,
+   "times": [
+    "22:00"
+   ],
    "venue": "RCA - Radioclube Agramonte / Espaço Agra",
    "city": "Porto",
    "zone": "porto",
@@ -9741,6 +9956,32 @@
     }
    ],
    "id": "2026-12-04-will-samson-rca"
+  },
+  {
+   "title": "Patuá",
+   "category": "musica",
+   "start": "2026-12-04T22:30",
+   "start_date": "2026-12-04",
+   "end_date": null,
+   "has_time": true,
+   "times": [
+    "22:30"
+   ],
+   "venue": "Hot Five Jazz & Blues Club",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "hot-five",
+   "free": false,
+   "family": false,
+   "image": "https://hotfive.pt/wp-content/uploads/2026/11/HOT-FIVE-QUADRADO-PATUA.jpg",
+   "links": [
+    {
+     "source": "Hot Five",
+     "url": "https://feverup.com/m/861181",
+     "price": null
+    }
+   ],
+   "id": "2026-12-04-patua"
   },
   {
    "title": "Baile Funk Brasil",
@@ -9824,6 +10065,32 @@
     }
    ],
    "id": "2026-12-04-jiggy"
+  },
+  {
+   "title": "Kebraku x Embrasa",
+   "category": "festas",
+   "start": "2026-12-04T23:59",
+   "start_date": "2026-12-04",
+   "end_date": null,
+   "has_time": true,
+   "times": [
+    "23:59"
+   ],
+   "venue": "Pérola Negra Club",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "perola-negra-club",
+   "free": false,
+   "family": false,
+   "image": "https://mato.s3.us-east-1.amazonaws.com/instagram/post-image/e5a7605ba273577ec00f1b9f726ae0be9969501868aef56ce78b2d8b02f80d12-original.webp",
+   "links": [
+    {
+     "source": "MATO",
+     "url": "https://ma.to/event/embrasa-kebraku-04-dec-2026",
+     "price": null
+    }
+   ],
+   "id": "2026-12-04-kebraku-x-embrasa"
   },
   {
    "title": "Teletech - Porto",
@@ -9929,6 +10196,30 @@
    "id": "2026-12-05-afinal-o-lobo-nao-e-mau-o-musical"
   },
   {
+   "title": "Almost Xmas",
+   "category": "comedia",
+   "start": "2026-12-05T00:00",
+   "start_date": "2026-12-05",
+   "end_date": null,
+   "has_time": false,
+   "times": [],
+   "venue": "Rua do Bolhão, 132",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "rua-do-bolhao",
+   "free": false,
+   "family": false,
+   "image": "http://thelastseat.com/ContentImages/ImagesLayout/5573-thumbnailkpplc29112026.png",
+   "links": [
+    {
+     "source": "The Last Seat",
+     "url": "https://thelastseat.com/almostxmas",
+     "price": 5.0
+    }
+   ],
+   "id": "2026-12-05-almost-xmas"
+  },
+  {
    "title": "Aqui Vive o Natal",
    "category": "workshops",
    "start": "2026-12-05T00:00",
@@ -9977,6 +10268,30 @@
    "id": "2026-12-05-aqui-e-natal-em-santo-tirso-2026-mercado-de-natal-iluminacoes-e-anima"
   },
   {
+   "title": "Bas Rotten & Vürmo",
+   "category": "musica",
+   "start": "2026-12-05T00:00",
+   "start_date": "2026-12-05",
+   "end_date": null,
+   "has_time": false,
+   "times": [],
+   "venue": "S dos Reis",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "s-dos-reis",
+   "free": false,
+   "family": false,
+   "image": "https://mato.s3.us-east-1.amazonaws.com/instagram/post-image/1892852400db1a67075ae80ed9f1d85f6935bfdf34c57e4b12702b09bff33b0a-original.webp",
+   "links": [
+    {
+     "source": "MATO",
+     "url": "https://ma.to/event/bas-rotten-vurmo-05-dec-2026",
+     "price": null
+    }
+   ],
+   "id": "2026-12-05-bas-rotten-vurmo"
+  },
+  {
    "title": "Bom(Barda) Natal",
    "category": "festas",
    "start": "2026-12-05T00:00",
@@ -9999,6 +10314,30 @@
     }
    ],
    "id": "2026-12-05-bom-barda-natal"
+  },
+  {
+   "title": "Born to Resist: LifeSick & more",
+   "category": "musica",
+   "start": "2026-12-05T00:00",
+   "start_date": "2026-12-05",
+   "end_date": null,
+   "has_time": false,
+   "times": [],
+   "venue": "Ferro",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "ferro-bar",
+   "free": false,
+   "family": false,
+   "image": "https://mato.s3.us-east-1.amazonaws.com/instagram/post-image/ac0f62a38644d214ee0ec1447b2320090116bb3773bee3da4d1158586ec96cfe-original.webp",
+   "links": [
+    {
+     "source": "MATO",
+     "url": "https://ma.to/event/born-to-resist-05-dec-2026",
+     "price": null
+    }
+   ],
+   "id": "2026-12-05-born-to-resist-lifesick-more"
   },
   {
    "title": "Christmas Bonsai Fest",
@@ -10361,6 +10700,30 @@
    "id": "2026-12-05-natal-no-porto-quarteirao-bombarda-recebe-concertos-oficinas-criativa"
   },
   {
+   "title": "Noite de Delírio",
+   "category": "musica",
+   "start": "2026-12-05T00:00",
+   "start_date": "2026-12-05",
+   "end_date": null,
+   "has_time": false,
+   "times": [],
+   "venue": "AL859 Art Space",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "al859-art-space",
+   "free": false,
+   "family": false,
+   "image": "https://mato.s3.us-east-1.amazonaws.com/instagram/post-image/1892852400db1a67075ae80ed9f1d85f6935bfdf34c57e4b12702b09bff33b0a-original.webp",
+   "links": [
+    {
+     "source": "MATO",
+     "url": "https://ma.to/event/noite-de-delirio-05-dec-2026",
+     "price": null
+    }
+   ],
+   "id": "2026-12-05-noite-de-delirio"
+  },
+  {
    "title": "O Sr. Aníbal",
    "category": "teatro",
    "start": "2026-12-05T00:00",
@@ -10630,6 +10993,30 @@
    "id": "2026-12-05-seminario-iron-mike-zambidis"
   },
   {
+   "title": "Shkerebert’ 2nd Edition",
+   "category": "musica",
+   "start": "2026-12-05T00:00",
+   "start_date": "2026-12-05",
+   "end_date": null,
+   "has_time": false,
+   "times": [],
+   "venue": "trintaetresporto",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "trintaetresporto",
+   "free": false,
+   "family": false,
+   "image": "https://mato.s3.us-east-1.amazonaws.com/instagram/post-image/1892852400db1a67075ae80ed9f1d85f6935bfdf34c57e4b12702b09bff33b0a-original.webp",
+   "links": [
+    {
+     "source": "MATO",
+     "url": "https://ma.to/event/shkerebert-2nd-edition-05-dec-2026",
+     "price": null
+    }
+   ],
+   "id": "2026-12-05-shkerebert-2nd-edition"
+  },
+  {
    "title": "TT Club Experience: TT ao vivo com 2 Fellas no Maria Pistolas",
    "category": "musica",
    "start": "2026-12-05T00:00",
@@ -10678,6 +11065,30 @@
    "id": "2026-12-05-the-blessed-madonna-celebra-os-20-anos-do-plano-b-numa-noite-historic"
   },
   {
+   "title": "Três Tristes Tigres celebram os 20 anos do Plano B",
+   "category": "festas",
+   "start": "2026-12-05T00:00",
+   "start_date": "2026-12-05",
+   "end_date": "2026-12-06",
+   "has_time": false,
+   "times": [],
+   "venue": "Plano B",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "plano-b",
+   "free": false,
+   "family": false,
+   "image": "https://agendaculturalporto.org/wp-content/uploads/2026/12/20250509_festival_impulso_nunoefconceicao_0587_TesteIII-scaled.jpg",
+   "links": [
+    {
+     "source": "Agenda Cultural Porto",
+     "url": "https://agendaculturalporto.org/eventos/tres-tristes-tigres-celebram-os-20-anos-do-plano-b-no-porto/",
+     "price": null
+    }
+   ],
+   "id": "2026-12-05-tres-tristes-tigres-celebram-os-20-anos-do-plano-b"
+  },
+  {
    "title": "Visita ao Museu da Misericórdia do Porto - 2026",
    "category": "exposicoes",
    "start": "2026-12-05T00:00",
@@ -10724,6 +11135,30 @@
     }
    ],
    "id": "2026-12-05-visita-ao-observatorio-astronomico-de-gaia"
+  },
+  {
+   "title": "yen_sung & amenegale",
+   "category": "festas",
+   "start": "2026-12-05T00:00",
+   "start_date": "2026-12-05",
+   "end_date": null,
+   "has_time": false,
+   "times": [],
+   "venue": "Pérola Negra",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "perola-negra",
+   "free": false,
+   "family": false,
+   "image": "https://mato.s3.us-east-1.amazonaws.com/instagram/post-image/d14fded02f54d6b9d5fcbd5d61b97b95d48a1532771b31cf97e1e8fe648d5ef7-original.webp",
+   "links": [
+    {
+     "source": "MATO",
+     "url": "https://ma.to/event/yensung-amenegale-05-dec-2026",
+     "price": null
+    }
+   ],
+   "id": "2026-12-05-yen-sung-amenegale"
   },
   {
    "title": "Ebenezer: Um Conto de Natal",
@@ -10933,7 +11368,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169716-atividade_sazonal_pc_dia-mhnc_up_polo_central/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-05-atividade-sazonal-pc-dia"
@@ -11115,7 +11550,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169710-kit_1_a_vida_do_jardim-galeria_da_biodiversidade/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-05-kit-1-a-vida-do-jardim"
@@ -12054,6 +12489,58 @@
    "id": "2026-12-05-visitas-guiadas-tnsj-2026"
   },
   {
+   "title": "41ª Edição Especial Samba No Porto 🇧🇷",
+   "category": "festas",
+   "start": "2026-12-05T13:00",
+   "start_date": "2026-12-05",
+   "end_date": null,
+   "has_time": true,
+   "times": [
+    "13:00"
+   ],
+   "venue": "Serra do Pilar - Vila Nova de Gaia - Porto - Portugal",
+   "city": "Vila Nova de Gaia",
+   "zone": "porto",
+   "venue_id": "serra-do-pilar",
+   "free": true,
+   "family": false,
+   "image": "http://www.thelastseat.com/ContentImages/ImagesLayout/5479-thumbnailawlhn01112026.png",
+   "links": [
+    {
+     "source": "The Last Seat",
+     "url": "https://thelastseat.com/ktlby",
+     "price": 0.0
+    }
+   ],
+   "id": "2026-12-05-41a-edicao-especial-samba-no-porto"
+  },
+  {
+   "title": "Amigo Secreto: Muro do Bacalhau",
+   "category": "comida",
+   "start": "2026-12-05T13:00",
+   "start_date": "2026-12-05",
+   "end_date": null,
+   "has_time": true,
+   "times": [
+    "13:00"
+   ],
+   "venue": "Musa das Virtudes",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "musa-das-virtudes",
+   "free": false,
+   "family": false,
+   "image": "https://mato.s3.us-east-1.amazonaws.com/instagram/post-image/d066b8e937cd69e7a375ab05c1baef22b78f4ba0fcb2209e2721198e3d4d6fae-original.webp",
+   "links": [
+    {
+     "source": "MATO",
+     "url": "https://ma.to/event/amigo-secreto-muro-do-bacalhau-05-dec-2026",
+     "price": null
+    }
+   ],
+   "id": "2026-12-05-amigo-secreto-muro-do-bacalhau"
+  },
+  {
    "title": "Samba No Porto na Serra do Pilar",
    "category": "danca",
    "start": "2026-12-05T13:05",
@@ -12804,7 +13291,7 @@
    "venue": "HOTFIVE UPTOWN",
    "city": "Porto",
    "zone": "porto",
-   "venue_id": "hotfive-uptown",
+   "venue_id": "hot-five",
    "free": false,
    "family": false,
    "image": "https://agendaculturalporto.org/wp-content/uploads/2026/11/Highlight_3_arurq9.jpg",
@@ -13279,7 +13766,7 @@
    "venue": "TMP-Rivoli",
    "city": "Porto",
    "zone": "porto",
-   "venue_id": "tmp-rivoli",
+   "venue_id": "rivoli",
    "free": false,
    "family": true,
    "image": "https://img.bol.pt/producao/imagens/espectaculos/cartaz156684.jpg?v=2",
@@ -13586,6 +14073,32 @@
     }
    ],
    "id": "2026-12-05-postais-de-natal-a-mao-oficina-gratuita-de-caligrafia-com-joao-fonsec"
+  },
+  {
+   "title": "Samba d’Avó — Samba Raiz e Pagode 90",
+   "category": "musica",
+   "start": "2026-12-05T16:00",
+   "start_date": "2026-12-05",
+   "end_date": null,
+   "has_time": true,
+   "times": [
+    "16:00"
+   ],
+   "venue": "Quintal 901 - RestoBar",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "quintal-901",
+   "free": false,
+   "family": true,
+   "image": "https://thelastseat.com/ContentImages/ImagesLayout/5550-thumbnaillhwws22112026.png",
+   "links": [
+    {
+     "source": "The Last Seat",
+     "url": "https://thelastseat.com/sambadavo32",
+     "price": 8.0
+    }
+   ],
+   "id": "2026-12-05-samba-d-avo-samba-raiz-e-pagode-90"
   },
   {
    "title": "Shkerebert' Fest",
@@ -14037,6 +14550,32 @@
    "id": "2026-12-05-natal-em-movimento"
   },
   {
+   "title": "PAGODE TERAPEUTICO",
+   "category": "festas",
+   "start": "2026-12-05T17:00",
+   "start_date": "2026-12-05",
+   "end_date": null,
+   "has_time": true,
+   "times": [
+    "17:00"
+   ],
+   "venue": "Essência Garden Social Club",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "essencia-garden-social-club",
+   "free": false,
+   "family": true,
+   "image": "http://thelastseat.com/ContentImages/ImagesLayout/5491-thumbnailuakdx09112026.png",
+   "links": [
+    {
+     "source": "The Last Seat",
+     "url": "https://thelastseat.com/PagodeTerapeuticoo",
+     "price": 7.0
+    }
+   ],
+   "id": "2026-12-05-pagode-terapeutico"
+  },
+  {
    "title": "Patrulha Pata™ Live! Heroes Unite | Super Bock Arena",
    "category": "musica",
    "start": "2026-12-05T17:00",
@@ -14365,14 +14904,19 @@
    "times": [
     "18:00"
    ],
-   "venue": "Asterisco",
+   "venue": "asterisco",
    "city": "Porto",
    "zone": "porto",
    "venue_id": "asterisco",
    "free": true,
    "family": false,
-   "image": "https://img.bndlyr.com/snmlouf5g8jmtqva/_assets/novvtbQ79u.jpg?fit=fill&w=800",
+   "image": "https://mato.s3.us-east-1.amazonaws.com/instagram/post-image/1892852400db1a67075ae80ed9f1d85f6935bfdf34c57e4b12702b09bff33b0a-original.webp",
    "links": [
+    {
+     "source": "MATO",
+     "url": "https://ma.to/event/dan-iro-neblina-05-dec-2026",
+     "price": null
+    },
     {
      "source": "Agenda Porto",
      "url": "https://www.agenda-porto.pt/evento/dan-iro-neblina/",
@@ -14947,6 +15491,32 @@
     }
    ],
    "id": "2026-12-05-apparently-raving"
+  },
+  {
+   "title": "INVICTA WRESTLING PT: CEIA DE PORRADA! // 5/12/26",
+   "category": "desporto",
+   "start": "2026-12-05T20:00",
+   "start_date": "2026-12-05",
+   "end_date": null,
+   "has_time": true,
+   "times": [
+    "20:00"
+   ],
+   "venue": "R. Manuel Lopes Fortuna Júnior 175, 4405-759 Vila Nova de Gaia",
+   "city": "Vila Nova de Gaia",
+   "zone": "metro",
+   "venue_id": "r-manuel-lopes-fortuna-junior-175",
+   "free": false,
+   "family": false,
+   "image": "http://thelastseat.com/ContentImages/ImagesLayout/5510-thumbnailgflhv22112026.jpeg",
+   "links": [
+    {
+     "source": "The Last Seat",
+     "url": "https://thelastseat.com/INVICTANATAL",
+     "price": 12.5
+    }
+   ],
+   "id": "2026-12-05-invicta-wrestling-pt-ceia-de-porrada-5-12-26"
   },
   {
    "title": "Teatro Musical | Eu quero o meu Natal",
@@ -15605,7 +16175,7 @@
    "id": "2026-12-05-the-loneliest-man-in-town"
   },
   {
-   "title": "This Will Destroy You regressam ao Porto para tocar dois álbuns fundamentais na íntegra",
+   "title": "This Will Destroy You",
    "category": "musica",
    "start": "2026-12-05T21:30",
    "start_date": "2026-12-05",
@@ -15617,18 +16187,23 @@
    "venue": "M.Ou.Co",
    "city": "Porto",
    "zone": "porto",
-   "venue_id": "m-ou-co",
+   "venue_id": "mouco",
    "free": false,
    "family": false,
-   "image": "https://agendaculturalporto.org/wp-content/uploads/2026/10/this-will-destroy-you-1.webp",
+   "image": "https://mato.s3.us-east-1.amazonaws.com/instagram/post-image/1892852400db1a67075ae80ed9f1d85f6935bfdf34c57e4b12702b09bff33b0a-original.webp",
    "links": [
+    {
+     "source": "MATO",
+     "url": "https://ma.to/event/this-will-destroy-you-05-dec-2026",
+     "price": null
+    },
     {
      "source": "Agenda Cultural Porto",
      "url": "https://agendaculturalporto.org/eventos/this-will-destroy-you-regressam-ao-porto-para-tocar-dois-albuns-fundamentais-na-integra/",
      "price": null
     }
    ],
-   "id": "2026-12-05-this-will-destroy-you-regressam-ao-porto-para-tocar-dois-albuns-funda"
+   "id": "2026-12-05-this-will-destroy-you"
   },
   {
    "title": "Uma Noite na Broadway",
@@ -15732,7 +16307,7 @@
      "price": "8€"
     }
    ],
-   "id": "2026-12-05-almost-xmas"
+   "id": "2026-12-05-almost-xmas-bar-of-soap"
   },
   {
    "title": "BRUNO DE SEDA",
@@ -15741,7 +16316,9 @@
    "start_date": "2026-12-05",
    "end_date": null,
    "has_time": true,
-   "times": [],
+   "times": [
+    "22:00"
+   ],
    "venue": "RADIOCLUBE AGRAMONTE",
    "city": "Porto",
    "zone": "porto",
@@ -15754,6 +16331,11 @@
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/188814-bruno_de_seda-radioclube_agramonte/",
      "price": "8"
+    },
+    {
+     "source": "MATO",
+     "url": "https://ma.to/event/bruno-de-seda-live-05-dec-2026",
+     "price": null
     }
    ],
    "id": "2026-12-05-bruno-de-seda"
@@ -15890,6 +16472,68 @@
    "id": "2026-12-05-novos-talentos-do-jazz"
   },
   {
+   "title": "Pagode da Joy",
+   "category": "festas",
+   "start": "2026-12-05T22:00",
+   "start_date": "2026-12-05",
+   "end_date": null,
+   "has_time": true,
+   "times": [
+    "22:00"
+   ],
+   "venue": "Bar do asé",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "bar-do-ase",
+   "free": false,
+   "family": true,
+   "image": "http://thelastseat.com/ContentImages/ImagesLayout/5538-thumbnailcwdhf18112026.png",
+   "links": [
+    {
+     "source": "The Last Seat",
+     "url": "https://thelastseat.com/Pagodedajoy",
+     "price": 7.0
+    }
+   ],
+   "id": "2026-12-05-pagode-da-joy"
+  },
+  {
+   "title": "20º Aniversário - Três Tristes Tigres (Concerto)",
+   "category": "musica",
+   "start": "2026-12-05T22:30",
+   "start_date": "2026-12-05",
+   "end_date": null,
+   "has_time": true,
+   "times": [
+    "22:30"
+   ],
+   "venue": "Plano B",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "plano-b",
+   "free": false,
+   "family": false,
+   "image": "https://dice-media.imgix.net/attachments/2026-10-12/a8f0cc31-d71a-4642-a850-63dc655677db.jpg?rect=0%2C0%2C2250%2C2250",
+   "links": [
+    {
+     "source": "DICE",
+     "url": "https://dice.fm/event/6acd00c1acb2f70001c0ee88",
+     "price": 15.92
+    },
+    {
+     "source": "MATO",
+     "url": "https://ma.to/event/plano-b-20th-anniversary-05-dec-2026",
+     "price": null
+    },
+    {
+     "source": "Agenda Porto",
+     "url": "https://www.agenda-porto.pt/evento/planob-tres-tristes-tigres/",
+     "price": "16€"
+    }
+   ],
+   "id": "2026-12-05-20o-aniversario-tres-tristes-tigres-concerto"
+  },
+  {
    "title": "Louise Hug e Gui Schwalm ao vivo no CastleRock",
    "category": "musica",
    "start": "2026-12-05T22:30",
@@ -15916,37 +16560,6 @@
    "id": "2026-12-05-louise-hug-e-gui-schwalm-ao-vivo-no-castlerock"
   },
   {
-   "title": "Três Tristes Tigres",
-   "category": "musica",
-   "start": "2026-12-05T22:30",
-   "start_date": "2026-12-05",
-   "end_date": null,
-   "has_time": true,
-   "times": [
-    "22:30"
-   ],
-   "venue": "Plano B",
-   "city": "Porto",
-   "zone": "porto",
-   "venue_id": "plano-b",
-   "free": false,
-   "family": false,
-   "image": "https://img.bndlyr.com/snmlouf5g8jmtqva/_assets/ns5VVkuMlD.jpg?fit=fill&w=800",
-   "links": [
-    {
-     "source": "Agenda Porto",
-     "url": "https://www.agenda-porto.pt/evento/planob-tres-tristes-tigres/",
-     "price": "16€"
-    },
-    {
-     "source": "Agenda Cultural Porto",
-     "url": "https://agendaculturalporto.org/eventos/tres-tristes-tigres-celebram-os-20-anos-do-plano-b-no-porto/",
-     "price": null
-    }
-   ],
-   "id": "2026-12-05-tres-tristes-tigres"
-  },
-  {
    "title": "Setaoc Mass @ Gare Porto",
    "category": "musica",
    "start": "2026-12-05T23:00",
@@ -15971,6 +16584,32 @@
    "id": "2026-12-05-setaoc-mass-gare-porto"
   },
   {
+   "title": "The Doors (Lizard King)",
+   "category": "musica",
+   "start": "2026-12-05T23:00",
+   "start_date": "2026-12-05",
+   "end_date": null,
+   "has_time": true,
+   "times": [
+    "23:00"
+   ],
+   "venue": "Hot Five Jazz & Blues Club",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "hot-five",
+   "free": false,
+   "family": false,
+   "image": "https://hotfive.pt/wp-content/uploads/2026/11/HOT-FIVE-QUADRADO-THE-DOORS.jpg",
+   "links": [
+    {
+     "source": "Hot Five",
+     "url": "https://feverup.com/m/858540",
+     "price": null
+    }
+   ],
+   "id": "2026-12-05-the-doors-lizard-king"
+  },
+  {
    "title": "The Doors Tribute",
    "category": "musica",
    "start": "2026-12-05T23:00",
@@ -15983,7 +16622,7 @@
    "venue": "Hot Five Jazz&Blues Club",
    "city": "Porto",
    "zone": "porto",
-   "venue_id": "hot-five-jazz-blues-club",
+   "venue_id": "hot-five",
    "free": false,
    "family": false,
    "image": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/bcf6f19e-e0f2-46ba-876d-5323e40e8dda.jpg",
@@ -16484,6 +17123,30 @@
    "id": "2026-12-06-seminario-viet-vo-dao"
   },
   {
+   "title": "TODA with Farofa & Guests",
+   "category": "festas",
+   "start": "2026-12-06T00:00",
+   "start_date": "2026-12-06",
+   "end_date": null,
+   "has_time": false,
+   "times": [],
+   "venue": "Ferro",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "ferro-bar",
+   "free": false,
+   "family": false,
+   "image": "https://mato.s3.us-east-1.amazonaws.com/instagram/post-image/ac0f62a38644d214ee0ec1447b2320090116bb3773bee3da4d1158586ec96cfe-original.webp",
+   "links": [
+    {
+     "source": "MATO",
+     "url": "https://ma.to/event/toda-with-farofa-guests-06-dec-2026",
+     "price": null
+    }
+   ],
+   "id": "2026-12-06-toda-with-farofa-guests"
+  },
+  {
    "title": "Teleduendes: três ajudantes do Pai Natal levam novo circo às ruas do Porto",
    "category": "teatro",
    "start": "2026-12-06T00:00",
@@ -16730,7 +17393,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169716-atividade_sazonal_pc_dia-mhnc_up_polo_central/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-06-atividade-sazonal-pc-dia"
@@ -16840,7 +17503,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169710-kit_1_a_vida_do_jardim-galeria_da_biodiversidade/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-06-kit-1-a-vida-do-jardim"
@@ -17829,6 +18492,32 @@
    "id": "2026-12-06-auto-da-barca-do-inferno-gil-vicente"
   },
   {
+   "title": "Bingo Bang at Musa das Virtudes",
+   "category": "outros",
+   "start": "2026-12-06T16:00",
+   "start_date": "2026-12-06",
+   "end_date": null,
+   "has_time": true,
+   "times": [
+    "16:00"
+   ],
+   "venue": "Musa das Virtudes",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "musa-das-virtudes",
+   "free": false,
+   "family": false,
+   "image": "https://mato.s3.us-east-1.amazonaws.com/instagram/post-image/815c70f65bb7627e321188ded825c9d3be04fd735d8f0178c19a1ef5db88c98f-original.webp",
+   "links": [
+    {
+     "source": "MATO",
+     "url": "https://ma.to/event/bingo-bang-at-musa-das-virtudes-06-dec-2026",
+     "price": null
+    }
+   ],
+   "id": "2026-12-06-bingo-bang-at-musa-das-virtudes"
+  },
+  {
    "title": "CICLO SUGGIA",
    "category": "musica",
    "start": "2026-12-06T16:00",
@@ -18114,6 +18803,32 @@
     }
    ],
    "id": "2026-12-06-o-quebra-nozes"
+  },
+  {
+   "title": "PAGODJÉ - PORTO",
+   "category": "musica",
+   "start": "2026-12-06T17:00",
+   "start_date": "2026-12-06",
+   "end_date": null,
+   "has_time": true,
+   "times": [
+    "17:00"
+   ],
+   "venue": "Rua da Galeria de Paris, 57",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "rua-da-galeria-de-paris",
+   "free": false,
+   "family": true,
+   "image": "http://thelastseat.com/ContentImages/ImagesLayout/5539-thumbnailuqsot18112026.png",
+   "links": [
+    {
+     "source": "The Last Seat",
+     "url": "https://thelastseat.com/pagodjenoporto",
+     "price": 5.0
+    }
+   ],
+   "id": "2026-12-06-pagodje-porto"
   },
   {
    "title": "Voga Chamber Orchestra",
@@ -18975,6 +19690,58 @@
    "id": "2026-12-06-noite-violenta-2"
   },
   {
+   "title": "Live Jazz (Jam Session)",
+   "category": "musica",
+   "start": "2026-12-06T22:30",
+   "start_date": "2026-12-06",
+   "end_date": null,
+   "has_time": true,
+   "times": [
+    "22:30"
+   ],
+   "venue": "Hot Five Jazz & Blues Club",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "hot-five",
+   "free": false,
+   "family": false,
+   "image": "https://hotfive.pt/wp-content/uploads/2026/11/HOT-FIVE-QUADRADO-JAM-SESSION.jpg",
+   "links": [
+    {
+     "source": "Hot Five",
+     "url": "https://feverup.com/m/858997",
+     "price": null
+    }
+   ],
+   "id": "2026-12-06-live-jazz-jam-session"
+  },
+  {
+   "title": "Nelasta NelFlow",
+   "category": "festas",
+   "start": "2026-12-06T23:00",
+   "start_date": "2026-12-06",
+   "end_date": null,
+   "has_time": true,
+   "times": [
+    "23:00"
+   ],
+   "venue": "The View - Porto",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "the-view",
+   "free": true,
+   "family": false,
+   "image": "http://thelastseat.com/ContentImages/ImagesLayout/5578-thumbnailfwifi01122026.png",
+   "links": [
+    {
+     "source": "The Last Seat",
+     "url": "https://thelastseat.com/ltpsr",
+     "price": 0.0
+    }
+   ],
+   "id": "2026-12-06-nelasta-nelflow"
+  },
+  {
    "title": "Tiny + Neiva + Bonus_Bass",
    "category": "festas",
    "start": "2026-12-06T23:59",
@@ -19071,30 +19838,6 @@
     }
    ],
    "id": "2026-12-07-ofir-sonic-fusion"
-  },
-  {
-   "title": "Samba na Estação – Edição de Natal",
-   "category": "danca",
-   "start": "2026-12-07T00:00",
-   "start_date": "2026-12-07",
-   "end_date": "2026-12-08",
-   "has_time": false,
-   "times": [],
-   "venue": "The Passenger Hostel",
-   "city": "Porto",
-   "zone": "porto",
-   "venue_id": "the-passenger-hostel",
-   "free": false,
-   "family": false,
-   "image": "https://agendaculturalporto.org/wp-content/uploads/2026/12/IMG_9694.jpg",
-   "links": [
-    {
-     "source": "Agenda Cultural Porto",
-     "url": "https://agendaculturalporto.org/eventos/samba-na-estacao-edicao-de-natal/",
-     "price": null
-    }
-   ],
-   "id": "2026-12-07-samba-na-estacao-edicao-de-natal"
   },
   {
    "title": "Semana Internacional de Turismo e Hospitalidade",
@@ -19315,7 +20058,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169716-atividade_sazonal_pc_dia-mhnc_up_polo_central/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-07-atividade-sazonal-pc-dia"
@@ -19962,6 +20705,37 @@
    "id": "2026-12-07-guest-chef-sessions-3-pulso"
   },
   {
+   "title": "Samba na Estação - Edição de Natal",
+   "category": "musica",
+   "start": "2026-12-07T20:00",
+   "start_date": "2026-12-07",
+   "end_date": null,
+   "has_time": true,
+   "times": [
+    "20:00"
+   ],
+   "venue": "Hostel the passenger",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "hostel-the-passenger",
+   "free": false,
+   "family": false,
+   "image": "http://thelastseat.com/ContentImages/ImagesLayout/5565-thumbnailtxqik26112026.png",
+   "links": [
+    {
+     "source": "The Last Seat",
+     "url": "https://thelastseat.com/Natal",
+     "price": 7.0
+    },
+    {
+     "source": "Agenda Cultural Porto",
+     "url": "https://agendaculturalporto.org/eventos/samba-na-estacao-edicao-de-natal/",
+     "price": null
+    }
+   ],
+   "id": "2026-12-07-samba-na-estacao-edicao-de-natal"
+  },
+  {
    "title": "Apollo Brown & Skyzoo trazem “The Easy Truth” ao Pérola Negra no Porto",
    "category": "musica",
    "start": "2026-12-07T21:00",
@@ -20010,6 +20784,37 @@
     }
    ],
    "id": "2026-12-07-concerto-solidario-de-natal"
+  },
+  {
+   "title": "Versus: Apollo Brown & Skyzoo no Porto",
+   "category": "musica",
+   "start": "2026-12-07T21:00",
+   "start_date": "2026-12-07",
+   "end_date": null,
+   "has_time": true,
+   "times": [
+    "21:00"
+   ],
+   "venue": "Pérola Negra",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "perola-negra",
+   "free": false,
+   "family": false,
+   "image": "https://dice-media.imgix.net/attachments/2026-10-13/fff29cbb-998a-49bf-813d-30fe4a5e2173.jpg?rect=0%2C0%2C1000%2C1000",
+   "links": [
+    {
+     "source": "DICE",
+     "url": "https://dice.fm/event/6acf6bf93afa5e0001bc2e9a",
+     "price": 30.56
+    },
+    {
+     "source": "MATO",
+     "url": "https://ma.to/event/apollo-brown-skyzoo-2026-12-07",
+     "price": null
+    }
+   ],
+   "id": "2026-12-07-versus-apollo-brown-skyzoo-no-porto"
   },
   {
    "title": "The Hunger Games: Amanhecer na Ceifa",
@@ -20103,7 +20908,9 @@
    "start_date": "2026-12-07",
    "end_date": null,
    "has_time": true,
-   "times": [],
+   "times": [
+    "21:30"
+   ],
    "venue": "RADIOCLUBE AGRAMONTE",
    "city": "Porto",
    "zone": "porto",
@@ -20116,6 +20923,11 @@
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/189534-nao_se_passa_nada_as_segundas_torquoise_daniel_catarino-radioclube_agramonte/",
      "price": "7"
+    },
+    {
+     "source": "MATO",
+     "url": "https://ma.to/event/torquoise-daniel-catarino-07-dec-2026",
+     "price": null
     }
    ],
    "id": "2026-12-07-nao-se-passa-nada-as-segundas-torquoise-daniel-catarino"
@@ -20638,7 +21450,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169716-atividade_sazonal_pc_dia-mhnc_up_polo_central/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-08-atividade-sazonal-pc-dia"
@@ -20714,7 +21526,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169710-kit_1_a_vida_do_jardim-galeria_da_biodiversidade/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-08-kit-1-a-vida-do-jardim"
@@ -21354,7 +22166,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/162401-o_fantasma_do_universo_a_procura_da_materia_escura-planetario_do_porto/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-08-o-fantasma-do-universo-a-procura-da-materia-escura"
@@ -21945,7 +22757,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/190282-cocp_a_condessa_de_hong_kong-cinemas_cinemax_penafiel/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-08-cocp-a-condessa-de-hong-kong"
@@ -22152,7 +22964,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169716-atividade_sazonal_pc_dia-mhnc_up_polo_central/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-09-atividade-sazonal-pc-dia"
@@ -22178,7 +22990,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169710-kit_1_a_vida_do_jardim-galeria_da_biodiversidade/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-09-kit-1-a-vida-do-jardim"
@@ -23133,6 +23945,58 @@
    "id": "2026-12-09-a-lemonade-stand-up-comedy"
   },
   {
+   "title": "Casa da Madeira Comédia 09/12",
+   "category": "comedia",
+   "start": "2026-12-09T21:00",
+   "start_date": "2026-12-09",
+   "end_date": null,
+   "has_time": true,
+   "times": [
+    "21:00"
+   ],
+   "venue": "Rua Torrinha, 55 Porto 4050-611 Porto",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "rua-torrinha",
+   "free": false,
+   "family": false,
+   "image": "https://thelastseat.com/ContentImages/ImagesLayout/5568-thumbnailrlgok28112026.jpeg",
+   "links": [
+    {
+     "source": "The Last Seat",
+     "url": "https://thelastseat.com/ahnrn",
+     "price": 5.0
+    }
+   ],
+   "id": "2026-12-09-casa-da-madeira-comedia-09-12"
+  },
+  {
+   "title": "FeRRO Comedy Club - 9 de Dezembro",
+   "category": "comedia",
+   "start": "2026-12-09T21:00",
+   "start_date": "2026-12-09",
+   "end_date": null,
+   "has_time": true,
+   "times": [
+    "21:00"
+   ],
+   "venue": "FeRRO Comedy Club (FERRO BAR)",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "ferro-bar",
+   "free": false,
+   "family": false,
+   "image": "https://thelastseat.com/ContentImages/ImagesLayout/5583-thumbnailuinms03122026.jpeg",
+   "links": [
+    {
+     "source": "The Last Seat",
+     "url": "https://thelastseat.com/ferrocomedyclub9Dezembro",
+     "price": 8.0
+    }
+   ],
+   "id": "2026-12-09-ferro-comedy-club-9-de-dezembro"
+  },
+  {
    "title": "Sakamoto 1996",
    "category": "musica",
    "start": "2026-12-09T21:00",
@@ -23239,6 +24103,32 @@
     }
    ],
    "id": "2026-12-09-quando-menos-se-espera"
+  },
+  {
+   "title": "Tour Universitária - AEFCNAUP",
+   "category": "comedia",
+   "start": "2026-12-09T21:30",
+   "start_date": "2026-12-09",
+   "end_date": null,
+   "has_time": true,
+   "times": [
+    "21:30"
+   ],
+   "venue": "Rua do Campo Alegre 823, 4150-180 Porto",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "rua-do-campo-alegre-823",
+   "free": false,
+   "family": false,
+   "image": "http://thelastseat.com/ContentImages/ImagesLayout/5580-thumbnailjckhg02122026.png",
+   "links": [
+    {
+     "source": "The Last Seat",
+     "url": "https://thelastseat.com/thecomedyloungeFCNAUP09dez",
+     "price": 5.0
+    }
+   ],
+   "id": "2026-12-09-tour-universitaria-aefcnaup"
   },
   {
    "title": "You Can’t Take It With You + It’s a Wonderful Night of the Living Dead",
@@ -23523,7 +24413,7 @@
    "venue": "Teatro Rivoli",
    "city": "Porto",
    "zone": "porto",
-   "venue_id": "teatro-rivoli",
+   "venue_id": "rivoli",
    "free": false,
    "family": false,
    "image": "https://agendaculturalporto.org/wp-content/uploads/2026/07/Teatro-Experimental-do-Porto-estreia-Icaria-no-Rivoli-e-interroga-o-desejo-de-utopia.jpg",
@@ -23681,7 +24571,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169716-atividade_sazonal_pc_dia-mhnc_up_polo_central/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-10-atividade-sazonal-pc-dia"
@@ -23707,7 +24597,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169710-kit_1_a_vida_do_jardim-galeria_da_biodiversidade/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-10-kit-1-a-vida-do-jardim"
@@ -24244,7 +25134,7 @@
    "venue": "TMP-Rivoli",
    "city": "Porto",
    "zone": "porto",
-   "venue_id": "tmp-rivoli",
+   "venue_id": "rivoli",
    "free": false,
    "family": false,
    "image": "https://img.bol.pt/producao/imagens/espectaculos/cartaz156608.jpg?v=3",
@@ -24600,7 +25490,7 @@
    "venue": "M.Ou.Co. - JAM Porto",
    "city": "Porto",
    "zone": "porto",
-   "venue_id": "m-ou-co",
+   "venue_id": "mouco",
    "free": false,
    "family": false,
    "image": "https://img.bndlyr.com/snmlouf5g8jmtqva/_assets/icaro.jpg?fit=fill&w=800",
@@ -24750,6 +25640,32 @@
    "id": "2026-12-10-a-bola-negra"
   },
   {
+   "title": "PlanoB Comedy Club - 10 de Dezembro",
+   "category": "comedia",
+   "start": "2026-12-10T22:00",
+   "start_date": "2026-12-10",
+   "end_date": null,
+   "has_time": true,
+   "times": [
+    "22:00"
+   ],
+   "venue": "Plano B",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "plano-b",
+   "free": false,
+   "family": false,
+   "image": "https://thelastseat.com/ContentImages/ImagesLayout/5547-thumbnailmitqr20112026.png",
+   "links": [
+    {
+     "source": "The Last Seat",
+     "url": "https://thelastseat.com/PlanoBcomedyclub10Dezembro",
+     "price": 10.0
+    }
+   ],
+   "id": "2026-12-10-planob-comedy-club-10-de-dezembro"
+  },
+  {
    "title": "Quiz Night no CastleRock",
    "category": "festas",
    "start": "2026-12-10T22:00",
@@ -24785,10 +25701,10 @@
    "times": [
     "22:30"
    ],
-   "venue": "Hot Five Jazz&Blues Club",
+   "venue": "Hot Five Jazz & Blues Club",
    "city": "Porto",
    "zone": "porto",
-   "venue_id": "hot-five-jazz-blues-club",
+   "venue_id": "hot-five",
    "free": false,
    "family": false,
    "image": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/f0198e69-2efe-4b85-9181-cf40e2b8a2c9.jpg",
@@ -24797,6 +25713,11 @@
      "source": "Fever",
      "url": "https://feverup.com/m/858539",
      "price": 12.5
+    },
+    {
+     "source": "Hot Five",
+     "url": "https://feverup.com/m/858539",
+     "price": null
     }
    ],
    "id": "2026-12-10-all-about-bossanova"
@@ -24980,7 +25901,7 @@
    "venue": "Coliseu do Porto Ageas",
    "city": "Porto",
    "zone": "porto",
-   "venue_id": "coliseu-do",
+   "venue_id": "coliseu",
    "free": false,
    "family": true,
    "image": "https://agendaculturalporto.org/wp-content/uploads/2026/11/Pinoquio-quer-apresentar-o-Circo-de-Natal-do-Coliseu-do-Porto.jpg",
@@ -25212,7 +26133,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169716-atividade_sazonal_pc_dia-mhnc_up_polo_central/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-11-atividade-sazonal-pc-dia"
@@ -25264,7 +26185,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169710-kit_1_a_vida_do_jardim-galeria_da_biodiversidade/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-11-kit-1-a-vida-do-jardim"
@@ -25959,7 +26880,7 @@
    "venue": "TMP-Rivoli",
    "city": "Porto",
    "zone": "porto",
-   "venue_id": "tmp-rivoli",
+   "venue_id": "rivoli",
    "free": false,
    "family": false,
    "image": "https://img.bol.pt/producao/imagens/espectaculos/cartaz156608.jpg?v=3",
@@ -26440,7 +27361,7 @@
    "venue": "M.Ou.Co. - JAM Porto",
    "city": "Porto",
    "zone": "porto",
-   "venue_id": "m-ou-co",
+   "venue_id": "mouco",
    "free": false,
    "family": false,
    "image": "https://img.bndlyr.com/snmlouf5g8jmtqva/_assets/tota.jpg?fit=fill&w=800",
@@ -26531,7 +27452,7 @@
    "venue": "Teatro Rivoli",
    "city": "Porto",
    "zone": "porto",
-   "venue_id": "tmp-rivoli",
+   "venue_id": "rivoli",
    "free": false,
    "family": false,
    "image": "https://img.bol.pt/producao/imagens/espectaculos/cartaz161772.jpg?v=2",
@@ -26564,10 +27485,10 @@
    "times": [
     "23:00"
    ],
-   "venue": "Hot Five Jazz&Blues Club",
+   "venue": "Hot Five Jazz & Blues Club",
    "city": "Porto",
    "zone": "porto",
-   "venue_id": "hot-five-jazz-blues-club",
+   "venue_id": "hot-five",
    "free": false,
    "family": false,
    "image": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/cc1cc056-189f-4257-9992-ae47551b77fc.jpeg",
@@ -26576,6 +27497,11 @@
      "source": "Fever",
      "url": "https://feverup.com/m/859677",
      "price": 12.5
+    },
+    {
+     "source": "Hot Five",
+     "url": "https://feverup.com/m/859677",
+     "price": null
     }
    ],
    "id": "2026-12-11-christmas-cabaret"
@@ -26682,6 +27608,30 @@
     }
    ],
    "id": "2026-12-12-7-a-edicao-do-mercado-kitsune-no-shopping-cidade-do-porto"
+  },
+  {
+   "title": "@jencardini at Plano B",
+   "category": "festas",
+   "start": "2026-12-12T00:00",
+   "start_date": "2026-12-12",
+   "end_date": null,
+   "has_time": false,
+   "times": [],
+   "venue": "Plano B",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "plano-b",
+   "free": false,
+   "family": false,
+   "image": "https://mato.s3.us-east-1.amazonaws.com/instagram/post-image/720d8ee290926f286fdb14868e129c95a406999a8eabb81c550cc4a065b93b4e-original.webp",
+   "links": [
+    {
+     "source": "MATO",
+     "url": "https://ma.to/event/jencardini-at-plano-b-2026-12-12",
+     "price": null
+    }
+   ],
+   "id": "2026-12-12-jencardini-at-plano-b"
   },
   {
    "title": "Aldeia Natal - Bagunte",
@@ -27140,6 +28090,30 @@
    "id": "2026-12-12-torneio-de-badminton-invicta-cidade"
   },
   {
+   "title": "VEM PRA RODA - GRANDE ANIVERSÁRIO DA NOSSA INAH!",
+   "category": "musica",
+   "start": "2026-12-12T00:00",
+   "start_date": "2026-12-12",
+   "end_date": null,
+   "has_time": false,
+   "times": [],
+   "venue": "Quintal 901 - Av. Da Boavista 901",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "quintal-901",
+   "free": false,
+   "family": false,
+   "image": "http://thelastseat.com/ContentImages/ImagesLayout/5519-thumbnailnwhsq16112026.jpeg",
+   "links": [
+    {
+     "source": "The Last Seat",
+     "url": "https://thelastseat.com/oncae",
+     "price": 5.0
+    }
+   ],
+   "id": "2026-12-12-vem-pra-roda-grande-aniversario-da-nossa-inah"
+  },
+  {
    "title": "Visita ao Museu da Misericórdia do Porto - 2026",
    "category": "exposicoes",
    "start": "2026-12-12T00:00",
@@ -27389,7 +28363,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169716-atividade_sazonal_pc_dia-mhnc_up_polo_central/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-12-atividade-sazonal-pc-dia"
@@ -27543,7 +28517,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169710-kit_1_a_vida_do_jardim-galeria_da_biodiversidade/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-12-kit-1-a-vida-do-jardim"
@@ -29033,7 +30007,7 @@
    "venue": "HOTFIVE UPTOWN",
    "city": "Porto",
    "zone": "porto",
-   "venue_id": "hotfive-uptown",
+   "venue_id": "hot-five",
    "free": false,
    "family": false,
    "image": "https://agendaculturalporto.org/wp-content/uploads/2026/11/a6178140-cf46-49a8-b15b-672c45881af2_1_vw4hq0.jpg",
@@ -29557,7 +30531,7 @@
    "venue": "TMP-Rivoli",
    "city": "Porto",
    "zone": "porto",
-   "venue_id": "tmp-rivoli",
+   "venue_id": "rivoli",
    "free": false,
    "family": false,
    "image": "https://img.bol.pt/producao/imagens/espectaculos/cartaz158839.jpg?v=2",
@@ -30211,7 +31185,7 @@
    "venue": "TMP-Rivoli",
    "city": "Porto",
    "zone": "porto",
-   "venue_id": "tmp-rivoli",
+   "venue_id": "rivoli",
    "free": false,
    "family": false,
    "image": "https://img.bol.pt/producao/imagens/espectaculos/cartaz158840.jpg?v=2",
@@ -30736,7 +31710,7 @@
    "venue": "TMP-Rivoli",
    "city": "Porto",
    "zone": "porto",
-   "venue_id": "tmp-rivoli",
+   "venue_id": "rivoli",
    "free": false,
    "family": false,
    "image": "https://img.bol.pt/producao/imagens/espectaculos/cartaz156608.jpg?v=3",
@@ -30874,7 +31848,7 @@
    "venue": "M.Ou.Co",
    "city": "Porto",
    "zone": "porto",
-   "venue_id": "m-ou-co",
+   "venue_id": "mouco",
    "free": false,
    "family": false,
    "image": "https://agendaculturalporto.org/wp-content/uploads/2026/09/Tasha-Tracie-apresentam-Serena-amp-Venus-ao-vivo-no-M.Ou_.Co_.-no-Porto-1.avif",
@@ -31157,13 +32131,41 @@
    "id": "2026-12-12-reset-revolucao"
   },
   {
+   "title": "Roberto Correia - Caldo Verde - Paços Ferreira( E. Castiça)",
+   "category": "comedia",
+   "start": "2026-12-12T21:30",
+   "start_date": "2026-12-12",
+   "end_date": null,
+   "has_time": true,
+   "times": [
+    "21:30"
+   ],
+   "venue": "R. da Truta, 4595-185 Frazão",
+   "city": "Paços de Ferreira",
+   "zone": "distrito",
+   "venue_id": "r-da-truta",
+   "free": false,
+   "family": false,
+   "image": "http://thelastseat.com/ContentImages/ImagesLayout/5360-thumbnailmdmka01102026.jpeg",
+   "links": [
+    {
+     "source": "The Last Seat",
+     "url": "https://thelastseat.com/caldoverdefrazao",
+     "price": 10.0
+    }
+   ],
+   "id": "2026-12-12-roberto-correia-caldo-verde-pacos-ferreira-e-castica"
+  },
+  {
    "title": "BARDINO + BRIAN BLAKER",
    "category": "musica",
    "start": "2026-12-12T22:00",
    "start_date": "2026-12-12",
    "end_date": null,
    "has_time": true,
-   "times": [],
+   "times": [
+    "22:00"
+   ],
    "venue": "RADIOCLUBE AGRAMONTE",
    "city": "Porto",
    "zone": "porto",
@@ -31176,6 +32178,11 @@
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/188815-bardino_brian_blaker-radioclube_agramonte/",
      "price": "15"
+    },
+    {
+     "source": "MATO",
+     "url": "https://ma.to/event/bardino-brian-blaker-12-dec-2026-1",
+     "price": null
     }
    ],
    "id": "2026-12-12-bardino-brian-blaker"
@@ -31259,6 +32266,32 @@
    "id": "2026-12-12-candlelight-queen-vs-the-beatles"
   },
   {
+   "title": "ESPECIAL PDR CANTA EXALTASAMBA",
+   "category": "musica",
+   "start": "2026-12-12T22:00",
+   "start_date": "2026-12-12",
+   "end_date": null,
+   "has_time": true,
+   "times": [
+    "22:00"
+   ],
+   "venue": "ACADÉMICO BAR",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "academico-bar",
+   "free": false,
+   "family": false,
+   "image": "http://thelastseat.com/ContentImages/ImagesLayout/5524-thumbnailqtrmw17112026.jpeg",
+   "links": [
+    {
+     "source": "The Last Seat",
+     "url": "https://thelastseat.com/pdrcantaexalta",
+     "price": 6.0
+    }
+   ],
+   "id": "2026-12-12-especial-pdr-canta-exaltasamba"
+  },
+  {
    "title": "Christmas Cabaret",
    "category": "teatro",
    "start": "2026-12-12T23:00",
@@ -31268,10 +32301,10 @@
    "times": [
     "23:00"
    ],
-   "venue": "Hot Five Jazz&Blues Club",
+   "venue": "Hot Five Jazz & Blues Club",
    "city": "Porto",
    "zone": "porto",
-   "venue_id": "hot-five-jazz-blues-club",
+   "venue_id": "hot-five",
    "free": false,
    "family": false,
    "image": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/cc1cc056-189f-4257-9992-ae47551b77fc.jpeg",
@@ -31280,6 +32313,11 @@
      "source": "Fever",
      "url": "https://feverup.com/m/859677",
      "price": 12.5
+    },
+    {
+     "source": "Hot Five",
+     "url": "https://feverup.com/m/859677",
+     "price": null
     }
    ],
    "id": "2026-12-12-christmas-cabaret"
@@ -31340,6 +32378,32 @@
     }
    ],
    "id": "2026-12-12-beyonce-fest"
+  },
+  {
+   "title": "Jen Cardini (FR)",
+   "category": "musica",
+   "start": "2026-12-12T23:59",
+   "start_date": "2026-12-12",
+   "end_date": null,
+   "has_time": true,
+   "times": [
+    "23:59"
+   ],
+   "venue": "Plano B",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "plano-b",
+   "free": false,
+   "family": false,
+   "image": "https://dice-media.imgix.net/attachments/2026-06-26/4ec2e505-00cf-4ec1-a54a-1995c3e9ee8f.jpg?rect=0%2C0%2C2250%2C2250",
+   "links": [
+    {
+     "source": "DICE",
+     "url": "https://dice.fm/event/6a3eb4adf2aef400018c24c6",
+     "price": 10.61
+    }
+   ],
+   "id": "2026-12-12-jen-cardini-fr"
   },
   {
    "title": "A Carta Mais Mágica do Ano leva uma oficina natalícia ao Museu FC Porto",
@@ -31438,6 +32502,30 @@
    "id": "2026-12-13-auto-da-barca-do-inferno-gil-vicente"
   },
   {
+   "title": "Bendito Alvoroço",
+   "category": "musica",
+   "start": "2026-12-13T00:00",
+   "start_date": "2026-12-13",
+   "end_date": null,
+   "has_time": false,
+   "times": [],
+   "venue": "Lapa Carioca Rua de Cervantes",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "lapa-carioca-rua-de-cervantes",
+   "free": false,
+   "family": false,
+   "image": "http://thelastseat.com/ContentImages/ImagesLayout/5530-thumbnailiypem17112026.png",
+   "links": [
+    {
+     "source": "The Last Seat",
+     "url": "https://thelastseat.com/benditoalvoroco",
+     "price": 5.0
+    }
+   ],
+   "id": "2026-12-13-bendito-alvoroco"
+  },
+  {
    "title": "Dream House 2027 — Desenha a Tua Futura Casa!",
    "category": "workshops",
    "start": "2026-12-13T00:00",
@@ -31489,6 +32577,30 @@
     }
    ],
    "id": "2026-12-13-elfina-patina"
+  },
+  {
+   "title": "Live Jazz (Jam Session)",
+   "category": "musica",
+   "start": "2026-12-13T00:00",
+   "start_date": "2026-12-13",
+   "end_date": null,
+   "has_time": false,
+   "times": [],
+   "venue": "Hot Five Jazz & Blues Club",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "hot-five",
+   "free": false,
+   "family": false,
+   "image": "https://hotfive.pt/wp-content/uploads/2026/11/HOT-FIVE-QUADRADO-JAM-SESSION.jpg",
+   "links": [
+    {
+     "source": "Hot Five",
+     "url": "https://feverup.com/m/858997",
+     "price": null
+    }
+   ],
+   "id": "2026-12-13-live-jazz-jam-session"
   },
   {
    "title": "MAD Christmas Market",
@@ -31734,7 +32846,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169716-atividade_sazonal_pc_dia-mhnc_up_polo_central/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-13-atividade-sazonal-pc-dia"
@@ -31945,7 +33057,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169710-kit_1_a_vida_do_jardim-galeria_da_biodiversidade/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-13-kit-1-a-vida-do-jardim"
@@ -32705,6 +33817,32 @@
    "id": "2026-12-13-aprumo-de-chiara-capparelli-umwelt-de-cie-endogene-morgan-cosquer"
   },
   {
+   "title": "Baile da Nostalgia - 2° EDIÇÃO",
+   "category": "comedia",
+   "start": "2026-12-13T16:00",
+   "start_date": "2026-12-13",
+   "end_date": null,
+   "has_time": true,
+   "times": [
+    "16:00"
+   ],
+   "venue": "Quintal 901 - RestoBar",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "quintal-901",
+   "free": false,
+   "family": false,
+   "image": "http://thelastseat.com/ContentImages/ImagesLayout/5520-thumbnailjevkf14112026.png",
+   "links": [
+    {
+     "source": "The Last Seat",
+     "url": "https://thelastseat.com/Bailedanostalgia2",
+     "price": 7.0
+    }
+   ],
+   "id": "2026-12-13-baile-da-nostalgia-2-edicao"
+  },
+  {
    "title": "Cinema em Arouca: “HEXE – O Reino da Magia”",
    "category": "cinema",
    "start": "2026-12-13T16:00",
@@ -33115,7 +34253,7 @@
    "venue": "M.Ou.Co. - JAM Porto",
    "city": "Porto",
    "zone": "porto",
-   "venue_id": "m-ou-co",
+   "venue_id": "mouco",
    "free": false,
    "family": false,
    "image": "https://img.bndlyr.com/snmlouf5g8jmtqva/_assets/pz.jpg?fit=fill&w=800",
@@ -33320,7 +34458,9 @@
    "start_date": "2026-12-13",
    "end_date": null,
    "has_time": true,
-   "times": [],
+   "times": [
+    "20:00"
+   ],
    "venue": "RADIOCLUBE AGRAMONTE",
    "city": "Porto",
    "zone": "porto",
@@ -33333,6 +34473,11 @@
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/185646-gwenifer_raymond-radioclube_agramonte/",
      "price": "10"
+    },
+    {
+     "source": "MATO",
+     "url": "https://ma.to/event/gwenifer-raymond-13-dec-2026",
+     "price": null
     }
    ],
    "id": "2026-12-13-gwenifer-raymond"
@@ -33613,7 +34758,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169716-atividade_sazonal_pc_dia-mhnc_up_polo_central/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-14-atividade-sazonal-pc-dia"
@@ -33976,6 +35121,30 @@
    "id": "2026-12-15-o-quebra-nozes"
   },
   {
+   "title": "Sitio do Costume - 15 Dezembro de 2026",
+   "category": "comedia",
+   "start": "2026-12-15T00:00",
+   "start_date": "2026-12-15",
+   "end_date": null,
+   "has_time": false,
+   "times": [],
+   "venue": "Av. da República 1363, 4430-192 Vila Nova de Gaia",
+   "city": "Vila Nova de Gaia",
+   "zone": "metro",
+   "venue_id": "av-da-republica-1363",
+   "free": false,
+   "family": false,
+   "image": "https://thelastseat.com/images/ogGray.jpeg",
+   "links": [
+    {
+     "source": "The Last Seat",
+     "url": "https://thelastseat.com/nnjwn",
+     "price": 5.0
+    }
+   ],
+   "id": "2026-12-15-sitio-do-costume-15-dezembro-de-2026"
+  },
+  {
    "title": "Visita ao Museu da Misericórdia do Porto - 2026",
    "category": "exposicoes",
    "start": "2026-12-15T00:00",
@@ -34072,7 +35241,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169716-atividade_sazonal_pc_dia-mhnc_up_polo_central/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-15-atividade-sazonal-pc-dia"
@@ -34124,7 +35293,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169710-kit_1_a_vida_do_jardim-galeria_da_biodiversidade/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-15-kit-1-a-vida-do-jardim"
@@ -35291,7 +36460,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169716-atividade_sazonal_pc_dia-mhnc_up_polo_central/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-16-atividade-sazonal-pc-dia"
@@ -35317,7 +36486,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169710-kit_1_a_vida_do_jardim-galeria_da_biodiversidade/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-16-kit-1-a-vida-do-jardim"
@@ -35633,6 +36802,32 @@
     }
    ],
    "id": "2026-12-16-visitas-guiadas-tnsj-2026"
+  },
+  {
+   "title": "WORKSHOP DE PERCUSSÃO DOS BLOCOS AFRO",
+   "category": "workshops",
+   "start": "2026-12-16T14:00",
+   "start_date": "2026-12-16",
+   "end_date": null,
+   "has_time": true,
+   "times": [
+    "14:00"
+   ],
+   "venue": "Conservatório de Música do Porto - Praça de Pedro Nunes, 4050-466 Porto",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "conservatorio-de-musica-do",
+   "free": false,
+   "family": false,
+   "image": "http://thelastseat.com/ContentImages/ImagesLayout/5534-thumbnailgwgaa17112026.jpeg",
+   "links": [
+    {
+     "source": "The Last Seat",
+     "url": "https://thelastseat.com/workshopblocosafro",
+     "price": 15.0
+    }
+   ],
+   "id": "2026-12-16-workshop-de-percussao-dos-blocos-afro"
   },
   {
    "title": "Hora do Conto",
@@ -36055,6 +37250,32 @@
    "id": "2026-12-16-ha-fado-no-mercado"
   },
   {
+   "title": "Casa da Madeira Comédia 16/12",
+   "category": "comedia",
+   "start": "2026-12-16T21:00",
+   "start_date": "2026-12-16",
+   "end_date": null,
+   "has_time": true,
+   "times": [
+    "21:00"
+   ],
+   "venue": "Rua Torrinha, 55 Porto 4050-611 Porto",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "rua-torrinha",
+   "free": false,
+   "family": false,
+   "image": "https://thelastseat.com/ContentImages/ImagesLayout/5569-thumbnailymrns28112026.jpeg",
+   "links": [
+    {
+     "source": "The Last Seat",
+     "url": "https://thelastseat.com/mlpla",
+     "price": 5.0
+    }
+   ],
+   "id": "2026-12-16-casa-da-madeira-comedia-16-12"
+  },
+  {
    "title": "Terapia: Marcelo Serrado transforma ansiedade, crises e a tentativa de ser normal em comédia no Porto",
    "category": "comedia",
    "start": "2026-12-16T21:00",
@@ -36305,6 +37526,30 @@
    "id": "2026-12-17-3-o-open-padelovers"
   },
   {
+   "title": "All About... Blues",
+   "category": "musica",
+   "start": "2026-12-17T00:00",
+   "start_date": "2026-12-17",
+   "end_date": null,
+   "has_time": false,
+   "times": [],
+   "venue": "Hot Five Jazz & Blues Club",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "hot-five",
+   "free": false,
+   "family": false,
+   "image": "https://hotfive.pt/wp-content/uploads/2026/11/HOT-FIVE-QUADRADO-ALL-ABOUT-BLUES_2.jpg",
+   "links": [
+    {
+     "source": "Hot Five",
+     "url": "https://hotfive.pt/shows/",
+     "price": null
+    }
+   ],
+   "id": "2026-12-17-all-about-blues"
+  },
+  {
    "title": "Aprender a Brincar: Constrói e Pinta o teu Brinquedo",
    "category": "workshops",
    "start": "2026-12-17T00:00",
@@ -36526,7 +37771,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169716-atividade_sazonal_pc_dia-mhnc_up_polo_central/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-17-atividade-sazonal-pc-dia"
@@ -36552,7 +37797,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169710-kit_1_a_vida_do_jardim-galeria_da_biodiversidade/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-17-kit-1-a-vida-do-jardim"
@@ -37585,7 +38830,9 @@
    "start_date": "2026-12-17",
    "end_date": null,
    "has_time": true,
-   "times": [],
+   "times": [
+    "22:00"
+   ],
    "venue": "RADIOCLUBE AGRAMONTE",
    "city": "Porto",
    "zone": "porto",
@@ -37598,6 +38845,11 @@
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/189535-unsafe_space_garden_frederica_campos-radioclube_agramonte/",
      "price": "8"
+    },
+    {
+     "source": "MATO",
+     "url": "https://ma.to/event/unsafe-space-garden-17-dec-2026",
+     "price": null
     }
    ],
    "id": "2026-12-17-unsafe-space-garden-frederica-campos"
@@ -37675,6 +38927,30 @@
     }
    ],
    "id": "2026-12-18-a-volta-ao-mundo-do-pai-natal"
+  },
+  {
+   "title": "Abba (I Abba Dream)",
+   "category": "musica",
+   "start": "2026-12-18T00:00",
+   "start_date": "2026-12-18",
+   "end_date": null,
+   "has_time": false,
+   "times": [],
+   "venue": "Hot Five Jazz & Blues Club",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "hot-five",
+   "free": false,
+   "family": false,
+   "image": "https://hotfive.pt/wp-content/uploads/2026/11/HOT-FIVE-QUADRADO-ABBA.jpg",
+   "links": [
+    {
+     "source": "Hot Five",
+     "url": "https://hotfive.pt/shows/",
+     "price": null
+    }
+   ],
+   "id": "2026-12-18-abba-i-abba-dream"
   },
   {
    "title": "Aprender a Brincar: Constrói e Pinta o teu Brinquedo",
@@ -38037,7 +39313,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169716-atividade_sazonal_pc_dia-mhnc_up_polo_central/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-18-atividade-sazonal-pc-dia"
@@ -38063,7 +39339,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169710-kit_1_a_vida_do_jardim-galeria_da_biodiversidade/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-18-kit-1-a-vida-do-jardim"
@@ -39245,7 +40521,9 @@
    "start_date": "2026-12-18",
    "end_date": null,
    "has_time": true,
-   "times": [],
+   "times": [
+    "22:00"
+   ],
    "venue": "RADIOCLUBE AGRAMONTE",
    "city": "Porto",
    "zone": "porto",
@@ -39258,6 +40536,11 @@
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/189723-cat_soup_obsoleto-radioclube_agramonte/",
      "price": "10"
+    },
+    {
+     "source": "MATO",
+     "url": "https://ma.to/event/cat-soup-obsoleto-18-dec-2026",
+     "price": null
     }
    ],
    "id": "2026-12-18-cat-soup-obsoleto"
@@ -39311,6 +40594,30 @@
     }
    ],
    "id": "2026-12-18-club-mosh"
+  },
+  {
+   "title": "@800gondomar Live",
+   "category": "musica",
+   "start": "2026-12-19T00:00",
+   "start_date": "2026-12-19",
+   "end_date": null,
+   "has_time": false,
+   "times": [],
+   "venue": "Plano B",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "plano-b",
+   "free": false,
+   "family": false,
+   "image": "https://mato.s3.us-east-1.amazonaws.com/instagram/post-image/377f184a87c29e4ba92b8a5f7817049921502751babae38f790f61a86c301d60-original.webp",
+   "links": [
+    {
+     "source": "MATO",
+     "url": "https://ma.to/event/800gondomar-2026-12-19",
+     "price": null
+    }
+   ],
+   "id": "2026-12-19-800gondomar-live"
   },
   {
    "title": "Aprender a Brincar: Constrói e Pinta o teu Brinquedo",
@@ -39697,6 +41004,30 @@
    "id": "2026-12-19-pequenos-grandes-artistas-galeria-ap-arte-bom-barda-natal-2026"
   },
   {
+   "title": "Plano B Showcase: Aveiro",
+   "category": "festas",
+   "start": "2026-12-19T00:00",
+   "start_date": "2026-12-19",
+   "end_date": null,
+   "has_time": false,
+   "times": [],
+   "venue": "58 Club",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "58-club",
+   "free": false,
+   "family": false,
+   "image": "https://mato.s3.us-east-1.amazonaws.com/instagram/post-image/fb84e5011f5d400d274633c33cc63cf823ff0d687e47292253b47c9a9285c8c3-original.webp",
+   "links": [
+    {
+     "source": "MATO",
+     "url": "https://ma.to/event/plano-b-showcase-aveiro-19-dec-2026",
+     "price": null
+    }
+   ],
+   "id": "2026-12-19-plano-b-showcase-aveiro"
+  },
+  {
    "title": "The Jazz Room cruza Frank Sinatra e Louis Armstrong numa homenagem ao swing e ao jazz vocal",
    "category": "musica",
    "start": "2026-12-19T00:00",
@@ -39707,7 +41038,7 @@
    "venue": "HOTFIVE UPTOWN",
    "city": "Porto",
    "zone": "porto",
-   "venue_id": "hotfive-uptown",
+   "venue_id": "hot-five",
    "free": false,
    "family": false,
    "image": "https://agendaculturalporto.org/wp-content/uploads/2026/11/higlight4_kcqjgo.jpg",
@@ -39941,7 +41272,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169716-atividade_sazonal_pc_dia-mhnc_up_polo_central/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-19-atividade-sazonal-pc-dia"
@@ -40069,7 +41400,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169710-kit_1_a_vida_do_jardim-galeria_da_biodiversidade/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-19-kit-1-a-vida-do-jardim"
@@ -41338,7 +42669,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/181433-planetario_do_porto_3clipse-planetario_do_porto/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-19-planetario-do-porto-3clipse"
@@ -42247,6 +43578,32 @@
    "id": "2026-12-19-um-natal-pop"
   },
   {
+   "title": "Um especial de Natal",
+   "category": "comedia",
+   "start": "2026-12-19T21:45",
+   "start_date": "2026-12-19",
+   "end_date": null,
+   "has_time": true,
+   "times": [
+    "21:45"
+   ],
+   "venue": "Av. Doutor João Canavarro 335 Vila do Conde",
+   "city": "Vila do Conde",
+   "zone": "metro",
+   "venue_id": "av-doutor-joao-canavarro-335-vila-do-conde",
+   "free": false,
+   "family": false,
+   "image": "http://thelastseat.com/ContentImages/ImagesLayout/5575-thumbnailgcnmu30112026.png",
+   "links": [
+    {
+     "source": "The Last Seat",
+     "url": "https://thelastseat.com/especialdenatal",
+     "price": 7.0
+    }
+   ],
+   "id": "2026-12-19-um-especial-de-natal"
+  },
+  {
    "title": "XMASROCKFEST",
    "category": "musica",
    "start": "2026-12-19T22:00",
@@ -42273,7 +43630,7 @@
    "id": "2026-12-19-xmasrockfest"
   },
   {
-   "title": "800 Gondomar",
+   "title": "800 Gondomar (Concerto)",
    "category": "musica",
    "start": "2026-12-19T22:30",
    "start_date": "2026-12-19",
@@ -42288,20 +43645,72 @@
    "venue_id": "plano-b",
    "free": false,
    "family": false,
-   "image": "https://img.bndlyr.com/snmlouf5g8jmtqva/_assets/nqs84Ovqa6.jpg?fit=fill&w=800",
+   "image": "https://dice-media.imgix.net/attachments/2026-06-26/3d481378-e435-49bb-9317-2021ae4d3044.jpg?rect=0%2C0%2C2250%2C2250",
    "links": [
+    {
+     "source": "DICE",
+     "url": "https://dice.fm/event/6a3eba3fbf5980000190a305",
+     "price": 8.49
+    },
     {
      "source": "Agenda Porto",
      "url": "https://www.agenda-porto.pt/evento/planob-800-gondomar/",
      "price": "8€"
-    },
+    }
+   ],
+   "id": "2026-12-19-800-gondomar-concerto"
+  },
+  {
+   "title": "800 Gondomar regressam ao Plano B com garage rock, punk e energia de palco",
+   "category": "musica",
+   "start": "2026-12-19T22:30",
+   "start_date": "2026-12-19",
+   "end_date": null,
+   "has_time": true,
+   "times": [
+    "22:30"
+   ],
+   "venue": "Plano B",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "plano-b",
+   "free": false,
+   "family": false,
+   "image": "https://agendaculturalporto.org/wp-content/uploads/2026/10/3d481378-e435-49bb-9317-2021ae4d3044.avif",
+   "links": [
     {
      "source": "Agenda Cultural Porto",
      "url": "https://agendaculturalporto.org/eventos/800-gondomar-regressam-ao-plano-b-com-garage-rock-punk-e-energia-de-palco/",
      "price": null
     }
    ],
-   "id": "2026-12-19-800-gondomar"
+   "id": "2026-12-19-800-gondomar-regressam-ao-plano-b-com-garage-rock-punk-e-energia-de-p"
+  },
+  {
+   "title": "Frank Sinatra (OJP)",
+   "category": "musica",
+   "start": "2026-12-19T22:30",
+   "start_date": "2026-12-19",
+   "end_date": null,
+   "has_time": true,
+   "times": [
+    "22:30"
+   ],
+   "venue": "Hot Five Jazz & Blues Club",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "hot-five",
+   "free": false,
+   "family": false,
+   "image": "https://hotfive.pt/wp-content/uploads/2026/11/HOT-FIVE-QUADRADO-FRANK-SINATRA.jpg",
+   "links": [
+    {
+     "source": "Hot Five",
+     "url": "https://feverup.com/m/845025",
+     "price": null
+    }
+   ],
+   "id": "2026-12-19-frank-sinatra-ojp"
   },
   {
    "title": "Tributo a Frank Sinatra com a Orquestra Jazz do Porto",
@@ -42316,7 +43725,7 @@
    "venue": "Hot Five Jazz&Blues Club",
    "city": "Porto",
    "zone": "porto",
-   "venue_id": "hot-five-jazz-blues-club",
+   "venue_id": "hot-five",
    "free": false,
    "family": false,
    "image": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/0df79a62-5aa4-4897-92b5-dcf01b555846.jpeg",
@@ -42457,6 +43866,30 @@
     }
    ],
    "id": "2026-12-20-desfile-tratores-de-natal"
+  },
+  {
+   "title": "Frank Sinatra (OJP)",
+   "category": "musica",
+   "start": "2026-12-20T00:00",
+   "start_date": "2026-12-20",
+   "end_date": null,
+   "has_time": false,
+   "times": [],
+   "venue": "Hot Five Jazz & Blues Club",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "hot-five",
+   "free": false,
+   "family": false,
+   "image": "https://hotfive.pt/wp-content/uploads/2026/11/HOT-FIVE-QUADRADO-FRANK-SINATRA.jpg",
+   "links": [
+    {
+     "source": "Hot Five",
+     "url": "https://feverup.com/m/845025",
+     "price": null
+    }
+   ],
+   "id": "2026-12-20-frank-sinatra-ojp"
   },
   {
    "title": "LUZ NAS TREVAS | Natal IEB Cedofeita",
@@ -42601,7 +44034,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169716-atividade_sazonal_pc_dia-mhnc_up_polo_central/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-20-atividade-sazonal-pc-dia"
@@ -42703,7 +44136,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169710-kit_1_a_vida_do_jardim-galeria_da_biodiversidade/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-20-kit-1-a-vida-do-jardim"
@@ -43783,7 +45216,9 @@
    "start_date": "2026-12-20",
    "end_date": null,
    "has_time": true,
-   "times": [],
+   "times": [
+    "18:00"
+   ],
    "venue": "RADIOCLUBE AGRAMONTE",
    "city": "Porto",
    "zone": "porto",
@@ -43796,6 +45231,11 @@
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/189536-marquise_reforma_agraria-radioclube_agramonte/",
      "price": "8"
+    },
+    {
+     "source": "MATO",
+     "url": "https://ma.to/event/marquise-reforma-agraria-20-dec-2026",
+     "price": null
     }
    ],
    "id": "2026-12-20-marquise-reforma-agraria"
@@ -43891,7 +45331,7 @@
    "venue": "Hot Five Jazz&Blues Club",
    "city": "Porto",
    "zone": "porto",
-   "venue_id": "hot-five-jazz-blues-club",
+   "venue_id": "hot-five",
    "free": false,
    "family": false,
    "image": "https://applications-media.feverup.com/image/upload/f_auto,w_720,h_720/fever2/plan/photo/0df79a62-5aa4-4897-92b5-dcf01b555846.jpeg",
@@ -44047,7 +45487,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169716-atividade_sazonal_pc_dia-mhnc_up_polo_central/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-21-atividade-sazonal-pc-dia"
@@ -44484,7 +45924,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169716-atividade_sazonal_pc_dia-mhnc_up_polo_central/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-22-atividade-sazonal-pc-dia"
@@ -44510,7 +45950,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169710-kit_1_a_vida_do_jardim-galeria_da_biodiversidade/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-22-kit-1-a-vida-do-jardim"
@@ -45308,7 +46748,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169716-atividade_sazonal_pc_dia-mhnc_up_polo_central/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-23-atividade-sazonal-pc-dia"
@@ -45367,7 +46807,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169710-kit_1_a_vida_do_jardim-galeria_da_biodiversidade/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-23-kit-1-a-vida-do-jardim"
@@ -45948,6 +47388,32 @@
    "id": "2026-12-23-ha-fado-no-mercado"
   },
   {
+   "title": "Casa da Madeira Comédia 23/12",
+   "category": "comedia",
+   "start": "2026-12-23T21:00",
+   "start_date": "2026-12-23",
+   "end_date": null,
+   "has_time": true,
+   "times": [
+    "21:00"
+   ],
+   "venue": "Rua Torrinha, 55 Porto 4050-611 Porto",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "rua-torrinha",
+   "free": false,
+   "family": false,
+   "image": "https://thelastseat.com/ContentImages/ImagesLayout/5570-thumbnailhomce28112026.jpeg",
+   "links": [
+    {
+     "source": "The Last Seat",
+     "url": "https://thelastseat.com/ucmmm",
+     "price": 5.0
+    }
+   ],
+   "id": "2026-12-23-casa-da-madeira-comedia-23-12"
+  },
+  {
    "title": "Fado com Miguel Bandeirinha",
    "category": "musica",
    "start": "2026-12-23T21:00",
@@ -46092,7 +47558,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169716-atividade_sazonal_pc_dia-mhnc_up_polo_central/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-24-atividade-sazonal-pc-dia"
@@ -46118,7 +47584,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169710-kit_1_a_vida_do_jardim-galeria_da_biodiversidade/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-24-kit-1-a-vida-do-jardim"
@@ -46356,6 +47822,30 @@
    "id": "2026-12-25-batida-unika-festa-afrobeat-e-afro-house"
   },
   {
+   "title": "Versus X-Mas",
+   "category": "festas",
+   "start": "2026-12-25T00:00",
+   "start_date": "2026-12-25",
+   "end_date": null,
+   "has_time": false,
+   "times": [],
+   "venue": "Plano B",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "plano-b",
+   "free": false,
+   "family": false,
+   "image": "https://mato.s3.us-east-1.amazonaws.com/instagram/post-image/9ff531ba02997f5b80c8452232542c6d2487ff875171f78c25a90ef9281140a3-original.webp",
+   "links": [
+    {
+     "source": "MATO",
+     "url": "https://ma.to/event/versus-x-mas-25-dec-2026",
+     "price": null
+    }
+   ],
+   "id": "2026-12-25-versus-x-mas"
+  },
+  {
    "title": "Visita ao Museu da Misericórdia do Porto - 2026",
    "category": "exposicoes",
    "start": "2026-12-25T00:00",
@@ -46426,7 +47916,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169716-atividade_sazonal_pc_dia-mhnc_up_polo_central/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-25-atividade-sazonal-pc-dia"
@@ -46452,7 +47942,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169710-kit_1_a_vida_do_jardim-galeria_da_biodiversidade/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-25-kit-1-a-vida-do-jardim"
@@ -46580,6 +48070,30 @@
     }
    ],
    "id": "2026-12-26-claudinho-brasil-estreia-se-no-norte-com-uma-noite-de-psytrance-no-ha"
+  },
+  {
+   "title": "Estudio Cedofeita 5th Anniversary",
+   "category": "musica",
+   "start": "2026-12-26T00:00",
+   "start_date": "2026-12-26",
+   "end_date": null,
+   "has_time": false,
+   "times": [],
+   "venue": "radioclube agramonte",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "radioclube-agramonte",
+   "free": false,
+   "family": false,
+   "image": "https://mato.s3.us-east-1.amazonaws.com/instagram/post-image/aefc27a3402e05fc2c67b39f1c063aa97c0b38a3df59d23cd2121b2b49027efe-original.webp",
+   "links": [
+    {
+     "source": "MATO",
+     "url": "https://ma.to/event/estudio-cedofeita-5th-anniversary-26-dec-2026",
+     "price": null
+    }
+   ],
+   "id": "2026-12-26-estudio-cedofeita-5th-anniversary"
   },
   {
    "title": "Gala Volley 2026",
@@ -46726,7 +48240,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169716-atividade_sazonal_pc_dia-mhnc_up_polo_central/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-26-atividade-sazonal-pc-dia"
@@ -46776,7 +48290,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169710-kit_1_a_vida_do_jardim-galeria_da_biodiversidade/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-26-kit-1-a-vida-do-jardim"
@@ -47513,6 +49027,11 @@
      "price": "10"
     },
     {
+     "source": "MATO",
+     "url": "https://ma.to/event/ultimate-mosh-of-the-year-iv-26-dec-2026",
+     "price": null
+    },
+    {
      "source": "Agenda Cultural Porto",
      "url": "https://agendaculturalporto.org/eventos/ultimate-mosh-of-the-year-iv-holocausto-canibal-crucivore-e-mangualde/",
      "price": null
@@ -47622,6 +49141,30 @@
     }
    ],
    "id": "2026-12-27-english-comedy-night"
+  },
+  {
+   "title": "Live Jazz (Jam Session)",
+   "category": "musica",
+   "start": "2026-12-27T00:00",
+   "start_date": "2026-12-27",
+   "end_date": null,
+   "has_time": false,
+   "times": [],
+   "venue": "Hot Five Jazz & Blues Club",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "hot-five",
+   "free": false,
+   "family": false,
+   "image": "https://hotfive.pt/wp-content/uploads/2026/11/HOT-FIVE-QUADRADO-JAM-SESSION.jpg",
+   "links": [
+    {
+     "source": "Hot Five",
+     "url": "https://feverup.com/m/858997",
+     "price": null
+    }
+   ],
+   "id": "2026-12-27-live-jazz-jam-session"
   },
   {
    "title": "Oficina de construção de brinquedos sonoros + Conversa-concerto sobre os instrumentos populares do Alto Minho",
@@ -47742,7 +49285,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169716-atividade_sazonal_pc_dia-mhnc_up_polo_central/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-27-atividade-sazonal-pc-dia"
@@ -47768,7 +49311,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169710-kit_1_a_vida_do_jardim-galeria_da_biodiversidade/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-27-kit-1-a-vida-do-jardim"
@@ -48091,7 +49634,7 @@
    "venue": "M.Ou.Co",
    "city": "Porto",
    "zone": "porto",
-   "venue_id": "m-ou-co",
+   "venue_id": "mouco",
    "free": false,
    "family": false,
    "image": "https://agendaculturalporto.org/wp-content/uploads/2026/11/Treze-Raios.jpg",
@@ -48145,7 +49688,7 @@
    "venue": "M.Ou.Co. - JAM Porto",
    "city": "Porto",
    "zone": "porto",
-   "venue_id": "m-ou-co",
+   "venue_id": "mouco",
    "free": false,
    "family": false,
    "image": "https://img.bndlyr.com/snmlouf5g8jmtqva/_assets/nOcAKZdomD.jpg?fit=fill&w=800",
@@ -48435,7 +49978,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169716-atividade_sazonal_pc_dia-mhnc_up_polo_central/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-28-atividade-sazonal-pc-dia"
@@ -48741,7 +50284,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169716-atividade_sazonal_pc_dia-mhnc_up_polo_central/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-29-atividade-sazonal-pc-dia"
@@ -48767,7 +50310,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169710-kit_1_a_vida_do_jardim-galeria_da_biodiversidade/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-29-kit-1-a-vida-do-jardim"
@@ -49357,7 +50900,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169716-atividade_sazonal_pc_dia-mhnc_up_polo_central/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-30-atividade-sazonal-pc-dia"
@@ -49383,7 +50926,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169710-kit_1_a_vida_do_jardim-galeria_da_biodiversidade/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-30-kit-1-a-vida-do-jardim"
@@ -49913,6 +51456,32 @@
    "id": "2026-12-30-a-lemonade-stand-up-comedy"
   },
   {
+   "title": "Casa da Madeira Comédia 30/12",
+   "category": "comedia",
+   "start": "2026-12-30T21:00",
+   "start_date": "2026-12-30",
+   "end_date": null,
+   "has_time": true,
+   "times": [
+    "21:00"
+   ],
+   "venue": "Rua Torrinha, 55 Porto 4050-611 Porto",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "rua-torrinha",
+   "free": false,
+   "family": false,
+   "image": "https://thelastseat.com/ContentImages/ImagesLayout/5571-thumbnailijlys28112026.jpeg",
+   "links": [
+    {
+     "source": "The Last Seat",
+     "url": "https://thelastseat.com/iybyy",
+     "price": 5.0
+    }
+   ],
+   "id": "2026-12-30-casa-da-madeira-comedia-30-12"
+  },
+  {
    "title": "ESPECIAL NATAL 2026 | ETC E TAL",
    "category": "comedia",
    "start": "2026-12-30T21:00",
@@ -50418,6 +51987,30 @@
      "price": null
     }
    ],
+   "id": "2026-12-31-nye-porto-new-year-s-eve-pub-crawl-varios-locais"
+  },
+  {
+   "title": "NYE Porto: New Year's Eve Pub Crawl",
+   "category": "festas",
+   "start": "2026-12-31T00:00",
+   "start_date": "2026-12-31",
+   "end_date": null,
+   "has_time": false,
+   "times": [],
+   "venue": "Fonte dos Leões, Praça de Gomes Teixeira 10, 4050-526 Porto, Portugal",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "fonte-dos-leoes",
+   "free": false,
+   "family": false,
+   "image": "http://thelastseat.com/ContentImages/ImagesLayout/4081-thumbnaileeaoi24092026.png",
+   "links": [
+    {
+     "source": "The Last Seat",
+     "url": "https://thelastseat.com/fgfcd",
+     "price": 60.0
+    }
+   ],
    "id": "2026-12-31-nye-porto-new-year-s-eve-pub-crawl"
   },
   {
@@ -50733,30 +52326,6 @@
    "id": "2026-12-31-portobay-teatro-jantar-de-gala-e-dj-ate-a-01h00-na-passagem-de-ano"
   },
   {
-   "title": "Réveillon Santa Reunião – Roda de Samba no Porto",
-   "category": "festas",
-   "start": "2026-12-31T00:00",
-   "start_date": "2026-12-31",
-   "end_date": "2027-01-01",
-   "has_time": false,
-   "times": [],
-   "venue": "A Beneficiência Familiar",
-   "city": "Porto",
-   "zone": "porto",
-   "venue_id": "a-beneficiencia-familiar",
-   "free": false,
-   "family": false,
-   "image": "https://agendaculturalporto.org/wp-content/uploads/2026/11/5449-cphdg27102026.png",
-   "links": [
-    {
-     "source": "Agenda Cultural Porto",
-     "url": "https://agendaculturalporto.org/eventos/reveillon-santa-reuniao-roda-de-samba-no-porto/",
-     "price": null
-    }
-   ],
-   "id": "2026-12-31-reveillon-santa-reuniao-roda-de-samba-no-porto"
-  },
-  {
    "title": "Réveillon de Hollywood na Póvoa de Varzim: jantar, saxofone e DJ no THE ONE Grand Hotel",
    "category": "festas",
    "start": "2026-12-31T00:00",
@@ -50901,30 +52470,6 @@
    "id": "2026-12-31-the-log-porto-hotel-celebra-2027-com-jantar-de-gala-musica-ao-vivo-e"
   },
   {
-   "title": "Throwback PORTO – NEW YEAR'S EVE 2026 (Back to 80s, 90s & 00s)",
-   "category": "festas",
-   "start": "2026-12-31T00:00",
-   "start_date": "2026-12-31",
-   "end_date": "2027-01-01",
-   "has_time": false,
-   "times": [],
-   "venue": "The Baron's Hall & Gallery",
-   "city": "Vila Nova de Gaia",
-   "zone": "metro",
-   "venue_id": "the-baron-s-hall-gallery",
-   "free": false,
-   "family": false,
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197272501%2F1754196647403%2F1%2Foriginal.20261104-164637?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=c7f1ebd271c3f560f804d7f3d18cd941",
-   "links": [
-    {
-     "source": "Eventbrite",
-     "url": "https://www.eventbrite.es/e/throwback-porto-new-years-eve-2026-back-to-80s-90s-00s-tickets-2004382791887",
-     "price": null
-    }
-   ],
-   "id": "2026-12-31-throwback-porto-new-year-s-eve-2026-back-to-80s-90s-00s"
-  },
-  {
    "title": "Throwback Porto leva os êxitos dos anos 80, 90 e 2000 à passagem de ano em Gaia",
    "category": "festas",
    "start": "2026-12-31T00:00",
@@ -51067,7 +52612,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169716-atividade_sazonal_pc_dia-mhnc_up_polo_central/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-31-atividade-sazonal-pc-dia"
@@ -51093,7 +52638,7 @@
     {
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/169710-kit_1_a_vida_do_jardim-galeria_da_biodiversidade/",
-     "price": "9999"
+     "price": null
     }
    ],
    "id": "2026-12-31-kit-1-a-vida-do-jardim"
@@ -51494,6 +53039,37 @@
    "id": "2026-12-31-magic-mike-recebe-2027-no-porto-com-jantar-espetaculo-e-festa-de-pass"
   },
   {
+   "title": "New Year's Eve!",
+   "category": "festas",
+   "start": "2026-12-31T20:00",
+   "start_date": "2026-12-31",
+   "end_date": null,
+   "has_time": true,
+   "times": [
+    "20:00"
+   ],
+   "venue": "Hot Five Jazz & Blues Club",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "hot-five",
+   "free": false,
+   "family": false,
+   "image": "https://hotfive.pt/wp-content/uploads/2026/11/HOT-FIVE-QUADRADO-NEW-YEARS-EVE.jpg",
+   "links": [
+    {
+     "source": "Hot Five",
+     "url": "https://feverup.com/m/845042",
+     "price": null
+    },
+    {
+     "source": "MATO",
+     "url": "https://ma.to/event/new-years-eve-2027-dinner-show-31-dec-2026",
+     "price": 80
+    }
+   ],
+   "id": "2026-12-31-new-year-s-eve"
+  },
+  {
    "title": "Passagem de Ano no BH Foz: jantar de gala de seis momentos e festa com DJs",
    "category": "festas",
    "start": "2026-12-31T20:00",
@@ -51532,7 +53108,7 @@
    "venue": "HOTFIVE UPTOWN",
    "city": "Porto",
    "zone": "porto",
-   "venue_id": "hotfive-uptown",
+   "venue_id": "hot-five",
    "free": false,
    "family": false,
    "image": "https://agendaculturalporto.org/wp-content/uploads/2026/12/d88bf03a-54e7-11f1-9d2b-8a02fd10aa7a.jpg",
@@ -51812,6 +53388,68 @@
     }
    ],
    "id": "2026-12-31-passagem-de-ano-2026-2027"
+  },
+  {
+   "title": "Réveillon - Santa reunião",
+   "category": "festas",
+   "start": "2026-12-31T23:00",
+   "start_date": "2026-12-31",
+   "end_date": null,
+   "has_time": true,
+   "times": [
+    "23:00"
+   ],
+   "venue": "A Beneficiência Familiar",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "a-beneficencia-familiar",
+   "free": false,
+   "family": true,
+   "image": "http://thelastseat.com/ContentImages/ImagesLayout/5449-thumbnailieqip27102026.png",
+   "links": [
+    {
+     "source": "The Last Seat",
+     "url": "https://thelastseat.com/ReveillonPorto",
+     "price": 12.0
+    },
+    {
+     "source": "Agenda Cultural Porto",
+     "url": "https://agendaculturalporto.org/eventos/reveillon-santa-reuniao-roda-de-samba-no-porto/",
+     "price": null
+    }
+   ],
+   "id": "2026-12-31-reveillon-santa-reuniao"
+  },
+  {
+   "title": "Throwback PORTO – NEW YEAR'S EVE 2026 (Back to 80s, 90s & 00s)",
+   "category": "festas",
+   "start": "2026-12-31T23:00",
+   "start_date": "2026-12-31",
+   "end_date": "2027-01-01",
+   "has_time": true,
+   "times": [
+    "23:00"
+   ],
+   "venue": "The Baron's Hall & Gallery",
+   "city": "Vila Nova de Gaia",
+   "zone": "metro",
+   "venue_id": "the-baron-s-hall-gallery",
+   "free": false,
+   "family": false,
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197272501%2F1754196647403%2F1%2Foriginal.20261104-164637?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=c7f1ebd271c3f560f804d7f3d18cd941",
+   "links": [
+    {
+     "source": "Eventbrite",
+     "url": "https://www.eventbrite.es/e/throwback-porto-new-years-eve-2026-back-to-80s-90s-00s-tickets-2004382791887",
+     "price": null
+    },
+    {
+     "source": "DICE",
+     "url": "https://dice.fm/event/6aeb6152d624ec00014eaafd",
+     "price": 27.5
+    }
+   ],
+   "id": "2026-12-31-throwback-porto-new-year-s-eve-2026-back-to-80s-90s-00s"
   },
   {
    "title": "Supertronik Bootleg",
@@ -55377,7 +57015,7 @@
    "venue": "HOTFIVE UPTOWN",
    "city": "Porto",
    "zone": "porto",
-   "venue_id": "hotfive-uptown",
+   "venue_id": "hot-five",
    "free": false,
    "family": false,
    "image": "https://agendaculturalporto.org/wp-content/uploads/2026/11/higlight1_cbejt4.jpg",
@@ -55944,7 +57582,7 @@
    "venue": "Coliseu do Porto Ageas",
    "city": "Porto",
    "zone": "porto",
-   "venue_id": "coliseu-do",
+   "venue_id": "coliseu",
    "free": false,
    "family": false,
    "image": "https://agendaculturalporto.org/wp-content/uploads/2026/02/paulo-segadaes_dscf8456-1-1-1.jpg",
@@ -56018,7 +57656,7 @@
    "venue": "Teatro Rivoli",
    "city": "Porto",
    "zone": "porto",
-   "venue_id": "teatro-rivoli",
+   "venue_id": "rivoli",
    "free": false,
    "family": true,
    "image": "https://agendaculturalporto.org/wp-content/uploads/2026/07/Quero-um-Piano-leva-musica-teatro-e-lingua-armenia-ao-Rivoli-para-familias.jpg",
@@ -56672,7 +58310,7 @@
    "venue": "HOTFIVE UPTOWN",
    "city": "Porto",
    "zone": "porto",
-   "venue_id": "hotfive-uptown",
+   "venue_id": "hot-five",
    "free": false,
    "family": false,
    "image": "https://agendaculturalporto.org/wp-content/uploads/2026/11/a6178140-cf46-49a8-b15b-672c45881af2_1_vw4hq0.jpg",
@@ -57318,7 +58956,7 @@
    "venue": "TMP-Rivoli",
    "city": "Porto",
    "zone": "porto",
-   "venue_id": "tmp-rivoli",
+   "venue_id": "rivoli",
    "free": false,
    "family": false,
    "image": "https://img.bol.pt/producao/imagens/espectaculos/cartaz163819.jpg?v=2",
@@ -57693,7 +59331,7 @@
    "venue": "TMP-Rivoli",
    "city": "Porto",
    "zone": "porto",
-   "venue_id": "tmp-rivoli",
+   "venue_id": "rivoli",
    "free": false,
    "family": false,
    "image": "https://img.bol.pt/producao/imagens/espectaculos/cartaz163819.jpg?v=2",
@@ -58172,7 +59810,7 @@
    "venue": "M.Ou.Co",
    "city": "Porto",
    "zone": "porto",
-   "venue_id": "m-ou-co",
+   "venue_id": "mouco",
    "free": false,
    "family": false,
    "image": "https://agendaculturalporto.org/wp-content/uploads/2026/05/cartaz152235_grande.jpg",
@@ -58991,7 +60629,7 @@
    "venue": "Jam Mouco | Porto",
    "city": "Porto",
    "zone": "porto",
-   "venue_id": "jam-mouco",
+   "venue_id": "mouco",
    "free": false,
    "family": false,
    "image": "https://info.ticketline.pt/images/Espectaculos/104460/cartaz.jpg?rev=20261130142650",
@@ -59053,7 +60691,7 @@
    "venue": "M.Ou.Co",
    "city": "Porto",
    "zone": "porto",
-   "venue_id": "m-ou-co",
+   "venue_id": "mouco",
    "free": false,
    "family": false,
    "image": "https://agendaculturalporto.org/wp-content/uploads/2026/10/9493513b-4d10-4078-8ab2-32b84c526d69.jpg",
@@ -60638,7 +62276,9 @@
    "start_date": "2027-02-19",
    "end_date": null,
    "has_time": true,
-   "times": [],
+   "times": [
+    "22:00"
+   ],
    "venue": "Ferro Bar",
    "city": "Porto",
    "zone": "porto",
@@ -60651,6 +62291,11 @@
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/187942-night_in_athens_she_can_t_afford_mascara-ferro_bar/",
      "price": "18"
+    },
+    {
+     "source": "MATO",
+     "url": "https://ma.to/event/night-in-athens-she-cant-afford-mascara-2027-02-19",
+     "price": null
     }
    ],
    "id": "2027-02-19-night-in-athens-she-can-t-afford-mascara"
@@ -61023,7 +62668,7 @@
    "venue": "TMP-Rivoli",
    "city": "Porto",
    "zone": "porto",
-   "venue_id": "tmp-rivoli",
+   "venue_id": "rivoli",
    "free": false,
    "family": false,
    "image": "https://img.bol.pt/producao/imagens/espectaculos/cartaz163827.jpg?v=2",
@@ -62359,7 +64004,7 @@
    "venue": "TMP-Rivoli",
    "city": "Porto",
    "zone": "porto",
-   "venue_id": "tmp-rivoli",
+   "venue_id": "rivoli",
    "free": false,
    "family": false,
    "image": "https://img.bol.pt/producao/imagens/espectaculos/cartaz163830.jpg?v=2",
@@ -62507,6 +64152,32 @@
     }
    ],
    "id": "2027-03-05-jaca-apresenta-crescendo"
+  },
+  {
+   "title": "Samba No Porto Edição Especial Xande de Pilares 🇧🇷",
+   "category": "musica",
+   "start": "2027-03-06T13:00",
+   "start_date": "2027-03-06",
+   "end_date": null,
+   "has_time": true,
+   "times": [
+    "13:00"
+   ],
+   "venue": "",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": null,
+   "free": false,
+   "family": false,
+   "image": "http://www.thelastseat.com/ContentImages/ImagesLayout/5566-thumbnailiumob27112026.png",
+   "links": [
+    {
+     "source": "The Last Seat",
+     "url": "https://thelastseat.com/sambanoportoxandedepilares",
+     "price": 15.0
+    }
+   ],
+   "id": "2027-03-06-samba-no-porto-edicao-especial-xande-de-pilares"
   },
   {
    "title": "Academia da Robótica regressa ao Planetário do Porto com 18 sessões para jovens",
@@ -62703,7 +64374,7 @@
    "venue": "TMP-Rivoli",
    "city": "Porto",
    "zone": "porto",
-   "venue_id": "tmp-rivoli",
+   "venue_id": "rivoli",
    "free": false,
    "family": false,
    "image": "https://img.bol.pt/producao/imagens/espectaculos/cartaz163830.jpg?v=2",
@@ -63526,7 +65197,7 @@
    "venue": "HOTFIVE UPTOWN",
    "city": "Porto",
    "zone": "porto",
-   "venue_id": "hotfive-uptown",
+   "venue_id": "hot-five",
    "free": false,
    "family": false,
    "image": "https://agendaculturalporto.org/wp-content/uploads/2026/11/higlight1_cbejt4.jpg",
@@ -63552,7 +65223,7 @@
    "venue": "Coliseu do Porto Ageas",
    "city": "Porto",
    "zone": "porto",
-   "venue_id": "coliseu-do",
+   "venue_id": "coliseu",
    "free": false,
    "family": false,
    "image": "https://agendaculturalporto.org/wp-content/uploads/2026/05/cartaz152830_grande.jpg",
@@ -64049,7 +65720,7 @@
    "venue": "Coliseu do Porto Ageas",
    "city": "Porto",
    "zone": "porto",
-   "venue_id": "coliseu-do",
+   "venue_id": "coliseu",
    "free": false,
    "family": false,
    "image": "https://agendaculturalporto.org/wp-content/uploads/2026/08/STOMP-regressa-ao-Coliseu-Porto-Ageas.jpg",
@@ -64853,6 +66524,32 @@
     }
    ],
    "id": "2027-03-21-candlelight-o-melhor-de-hans-zimmer"
+  },
+  {
+   "title": "Ak'chamel",
+   "category": "musica",
+   "start": "2027-03-22T18:45",
+   "start_date": "2027-03-22",
+   "end_date": null,
+   "has_time": true,
+   "times": [
+    "18:45"
+   ],
+   "venue": "Lovers & Lollypops",
+   "city": "Porto",
+   "zone": "porto",
+   "venue_id": "lovers-lollypops",
+   "free": false,
+   "family": false,
+   "image": "https://dice-media.imgix.net/attachments/2026-11-24/00a8cdc8-18cf-4e2d-a1e9-91477b873262.jpg?rect=0%2C0%2C6947%2C6947",
+   "links": [
+    {
+     "source": "DICE",
+     "url": "https://dice.fm/event/6b05c19fd6b7f40001adda32",
+     "price": 12.74
+    }
+   ],
+   "id": "2027-03-22-ak-chamel"
   },
   {
    "title": "Minimal",
