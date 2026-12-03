@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T17:00:31+00:00",
+ "generated_at": "2026-12-03T17:54:34+00:00",
  "region": "Porto",
  "categories": [
   {
@@ -242,7 +242,7 @@
   "Agenda Cultural Porto": {
    "raw": 558,
    "fetched_at": "2026-12-03T14:43:38",
-   "kept": 554
+   "kept": 553
   },
   "Culturgest Porto": {
    "raw": 1,
@@ -6222,7 +6222,7 @@
    "times": [
     "21:30"
    ],
-   "venue": "T. M. Constantino Nery",
+   "venue": "Teatro Municipal de Matosinhos Constantino Nery",
    "city": "Porto",
    "zone": "metro",
    "venue_id": "t-m-constantino-nery",
@@ -6234,28 +6234,7 @@
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/183493-a_experiencia-t_m_constantino_nery/",
      "price": "7.5"
-    }
-   ],
-   "id": "2026-12-03-a-experiencia"
-  },
-  {
-   "title": "A Experiência",
-   "category": "teatro",
-   "start": "2026-12-03T21:30",
-   "start_date": "2026-12-03",
-   "end_date": null,
-   "has_time": true,
-   "times": [
-    "21:30"
-   ],
-   "venue": "Teatro Municipal de Matosinhos Constantino Nery",
-   "city": "Matosinhos",
-   "zone": "metro",
-   "venue_id": "teatro-municipal-de-matosinhos-constantino-nery",
-   "free": false,
-   "family": false,
-   "image": "https://www.cm-matosinhos.pt/imgcrop/cmmatosinhos/uploads/event/thumbnail/9828/dest_a_experiencia_1_600_365.jpg",
-   "links": [
+    },
     {
      "source": "Agenda Matosinhos",
      "url": "https://www.cm-matosinhos.pt/evento/a-experiencia",
@@ -6272,7 +6251,7 @@
      "price": null
     }
    ],
-   "id": "2026-12-03-a-experiencia-teatro-municipal-de-matosinhos-constantino-nery"
+   "id": "2026-12-03-a-experiencia"
   },
   {
    "title": "Banana Split, da Companhia Musgo",
@@ -6358,35 +6337,14 @@
      "source": "Agenda Porto",
      "url": "https://www.agenda-porto.pt/evento/brazil-de-terry-gilliam/",
      "price": "7€"
-    }
-   ],
-   "id": "2026-12-03-brazil-de-terry-gilliam-era-uma-vez-no-passos"
-  },
-  {
-   "title": "Brazil, de Terry Gilliam — Um Natal à Passos Manuel",
-   "category": "cinema",
-   "start": "2026-12-03T21:30",
-   "start_date": "2026-12-03",
-   "end_date": null,
-   "has_time": true,
-   "times": [
-    "21:30"
-   ],
-   "venue": "Passos Manuel",
-   "city": "Porto",
-   "zone": "porto",
-   "venue_id": "passos-manuel",
-   "free": false,
-   "family": false,
-   "image": "https://agendaculturalporto.org/wp-content/uploads/2026/12/Brazil-de-Terry-Gilliam-Um-Natal-a-Passos-Manuel.jpg",
-   "links": [
+    },
     {
      "source": "Agenda Cultural Porto",
      "url": "https://agendaculturalporto.org/eventos/brazil-de-terry-gilliam-um-natal-a-passos-manuel/",
      "price": null
     }
    ],
-   "id": "2026-12-03-brazil-de-terry-gilliam-um-natal-a-passos-manuel"
+   "id": "2026-12-03-brazil-de-terry-gilliam-era-uma-vez-no-passos"
   },
   {
    "title": "Ebenezer: Um Conto de Natal",
@@ -9366,7 +9324,7 @@
    "times": [
     "21:30"
    ],
-   "venue": "T. M. Constantino Nery",
+   "venue": "Teatro Municipal de Matosinhos Constantino Nery",
    "city": "Porto",
    "zone": "metro",
    "venue_id": "t-m-constantino-nery",
@@ -9378,28 +9336,7 @@
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/183493-a_experiencia-t_m_constantino_nery/",
      "price": "7.5"
-    }
-   ],
-   "id": "2026-12-04-a-experiencia"
-  },
-  {
-   "title": "A Experiência",
-   "category": "teatro",
-   "start": "2026-12-04T21:30",
-   "start_date": "2026-12-04",
-   "end_date": null,
-   "has_time": true,
-   "times": [
-    "21:30"
-   ],
-   "venue": "Teatro Municipal de Matosinhos Constantino Nery",
-   "city": "Matosinhos",
-   "zone": "metro",
-   "venue_id": "teatro-municipal-de-matosinhos-constantino-nery",
-   "free": false,
-   "family": false,
-   "image": "https://www.cm-matosinhos.pt/imgcrop/cmmatosinhos/uploads/event/thumbnail/9828/dest_a_experiencia_1_600_365.jpg",
-   "links": [
+    },
     {
      "source": "Agenda Matosinhos",
      "url": "https://www.cm-matosinhos.pt/evento/a-experiencia",
@@ -9411,7 +9348,7 @@
      "price": null
     }
    ],
-   "id": "2026-12-04-a-experiencia-teatro-municipal-de-matosinhos-constantino-nery"
+   "id": "2026-12-04-a-experiencia"
   },
   {
    "title": "Auto da Barca do Inferno",
@@ -16402,8 +16339,10 @@
    "start_date": "2026-12-05",
    "end_date": null,
    "has_time": true,
-   "times": [],
-   "venue": "T. M. Constantino Nery",
+   "times": [
+    "22:00"
+   ],
+   "venue": "Teatro Municipal de Matosinhos Constantino Nery",
    "city": "Porto",
    "zone": "metro",
    "venue_id": "t-m-constantino-nery",
@@ -16415,61 +16354,19 @@
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/189201-ciclo_novos_talentos_do_jazz_orquestra_jazz_matosinhos_juan_saus_ruiz-t_m_constantino_nery/",
      "price": "7.5"
-    }
-   ],
-   "id": "2026-12-05-ciclo-novos-talentos-do-jazz-orquestra-jazz-matosinhos-juan-saus-ruiz"
-  },
-  {
-   "title": "Juan Saus Ruiz",
-   "category": "musica",
-   "start": "2026-12-05T22:00",
-   "start_date": "2026-12-05",
-   "end_date": null,
-   "has_time": true,
-   "times": [
-    "22:00"
-   ],
-   "venue": "Teatro Municipal de Matosinhos Constantino Nery",
-   "city": "Matosinhos",
-   "zone": "metro",
-   "venue_id": "teatro-municipal-de-matosinhos-constantino-nery",
-   "free": false,
-   "family": false,
-   "image": "https://iporto.amp.pt/content/uploads/2026/11/evento_ojm_5dez_1_2500_2500-1-615x324.jpg",
-   "links": [
+    },
+    {
+     "source": "Agenda Matosinhos",
+     "url": "https://www.cm-matosinhos.pt/evento/novos-talentos-do-jazz-80",
+     "price": null
+    },
     {
      "source": "iPorto (AMP)",
      "url": "https://iporto.amp.pt/eventos/juan-saus-ruiz/",
      "price": null
     }
    ],
-   "id": "2026-12-05-juan-saus-ruiz"
-  },
-  {
-   "title": "Novos Talentos do Jazz",
-   "category": "musica",
-   "start": "2026-12-05T22:00",
-   "start_date": "2026-12-05",
-   "end_date": null,
-   "has_time": true,
-   "times": [
-    "22:00"
-   ],
-   "venue": "Teatro Municipal de Matosinhos Constantino Nery",
-   "city": "Matosinhos",
-   "zone": "metro",
-   "venue_id": "teatro-municipal-de-matosinhos-constantino-nery",
-   "free": false,
-   "family": false,
-   "image": "https://www.cm-matosinhos.pt/imgcrop/cmmatosinhos/uploads/event/thumbnail/10081/dest_ojm_1_600_365.jpg",
-   "links": [
-    {
-     "source": "Agenda Matosinhos",
-     "url": "https://www.cm-matosinhos.pt/evento/novos-talentos-do-jazz-80",
-     "price": null
-    }
-   ],
-   "id": "2026-12-05-novos-talentos-do-jazz"
+   "id": "2026-12-05-ciclo-novos-talentos-do-jazz-orquestra-jazz-matosinhos-juan-saus-ruiz"
   },
   {
    "title": "Pagode da Joy",
@@ -21164,30 +21061,6 @@
    "id": "2026-12-08-christmas-dance-experience"
   },
   {
-   "title": "Dancem Todos",
-   "category": "danca",
-   "start": "2026-12-08T00:00",
-   "start_date": "2026-12-08",
-   "end_date": "2026-12-20",
-   "has_time": false,
-   "times": [],
-   "venue": "Teatro Municipal de Matosinhos Constantino Nery",
-   "city": "Matosinhos",
-   "zone": "metro",
-   "venue_id": "teatro-municipal-de-matosinhos-constantino-nery",
-   "free": false,
-   "family": false,
-   "image": "https://www.cm-matosinhos.pt/imgcrop/cmmatosinhos/uploads/event/thumbnail/10101/dest_dancem_todos_1_600_365.jpg",
-   "links": [
-    {
-     "source": "Agenda Matosinhos",
-     "url": "https://www.cm-matosinhos.pt/evento/dancem-todos-33",
-     "price": null
-    }
-   ],
-   "id": "2026-12-08-dancem-todos"
-  },
-  {
    "title": "Foi Magia a Mais!",
    "category": "teatro",
    "start": "2026-12-08T00:00",
@@ -22262,7 +22135,7 @@
    "end_date": null,
    "has_time": true,
    "times": [],
-   "venue": "T. M. Constantino Nery",
+   "venue": "Teatro Municipal de Matosinhos Constantino Nery",
    "city": "Porto",
    "zone": "metro",
    "venue_id": "t-m-constantino-nery",
@@ -22274,6 +22147,11 @@
      "source": "BOL",
      "url": "https://www.bol.pt/Comprar/Bilhetes/189128-gala_de_natal_2026_just_dance_school_dancem_todos_inverno_26-t_m_constantino_nery/",
      "price": "7.5"
+    },
+    {
+     "source": "Agenda Matosinhos",
+     "url": "https://www.cm-matosinhos.pt/evento/dancem-todos-33",
+     "price": null
     }
    ],
    "id": "2026-12-08-gala-de-natal-2026-just-dance-school-dancem-todos-inverno-26"
@@ -26695,7 +26573,7 @@
    "times": [
     "18:00"
    ],
-   "venue": "BASE atelier",
+   "venue": "BASE atelier . cowork",
    "city": "Porto",
    "zone": "porto",
    "venue_id": "base-atelier",
@@ -26707,35 +26585,14 @@
      "source": "Agenda Porto",
      "url": "https://www.agenda-porto.pt/evento/paisagens-bordadas-edicao-de-natal-1795708918809/",
      "price": "50€"
-    }
-   ],
-   "id": "2026-12-11-paisagens-bordadas-edicao-de-natal"
-  },
-  {
-   "title": "Paisagens Bordadas: oficina de Natal ensina a desenhar com máquina de costura",
-   "category": "workshops",
-   "start": "2026-12-11T18:00",
-   "start_date": "2026-12-11",
-   "end_date": null,
-   "has_time": true,
-   "times": [
-    "18:00"
-   ],
-   "venue": "BASE atelier . cowork",
-   "city": "Porto",
-   "zone": "porto",
-   "venue_id": "base-atelier-cowork",
-   "free": false,
-   "family": false,
-   "image": "https://agendaculturalporto.org/wp-content/uploads/2026/11/Captura-de-ecra-2026-11-15-100826.png",
-   "links": [
+    },
     {
      "source": "Agenda Cultural Porto",
      "url": "https://agendaculturalporto.org/eventos/paisagens-bordadas-oficina-de-natal-ensina-a-desenhar-com-maquina-de-costura/",
      "price": null
     }
    ],
-   "id": "2026-12-11-paisagens-bordadas-oficina-de-natal-ensina-a-desenhar-com-maquina-de"
+   "id": "2026-12-11-paisagens-bordadas-edicao-de-natal"
   },
   {
    "title": "A música de Natal no CMSM",
@@ -32926,32 +32783,6 @@
     }
    ],
    "id": "2026-12-13-experimentar-ceramicas-oficina-sensorial-para-bebes"
-  },
-  {
-   "title": "Experimentar Cerâmicas: oficina para bebés em dezembro",
-   "category": "workshops",
-   "start": "2026-12-13T10:00",
-   "start_date": "2026-12-13",
-   "end_date": null,
-   "has_time": true,
-   "times": [
-    "10:00"
-   ],
-   "venue": "Oficina Josefina",
-   "city": "Porto",
-   "zone": "porto",
-   "venue_id": "oficina-josefina",
-   "free": false,
-   "family": true,
-   "image": "https://agendaculturalporto.org/wp-content/uploads/2026/06/d388e57b1886876d7d09d6c502ae878e-large.jpg",
-   "links": [
-    {
-     "source": "Agenda Cultural Porto",
-     "url": "https://agendaculturalporto.org/eventos/experimentar-ceramicas-oficina-para-bebes-em-dezembro/",
-     "price": null
-    }
-   ],
-   "id": "2026-12-13-experimentar-ceramicas-oficina-para-bebes-em-dezembro"
   },
   {
    "title": "Fórum Serpentina",

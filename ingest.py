@@ -284,6 +284,21 @@ def norm_venue(v: str) -> str:
     return " ".join(re.findall(r"[a-z0-9]+", v))
 
 
+def base_title(t: str) -> str:
+    """The title before its subtitle: "Brazil, de Terry Gilliam — Um Natal à Passos Manuel" and
+    "Brazil, de Terry Gilliam (Era Uma Vez No Passos)" both give "brazil terry gilliam"."""
+    return norm_title(re.split(r"\s[—–-]\s|\s?[(\[|:]", t or "", maxsplit=1)[0])
+
+
+def venue_words_match(va: str, vb: str) -> bool:
+    """"t m constantino nery" vs "teatro municipal de matosinhos constantino nery": every word of 4+ letters in
+    the shorter name is in the longer one (at least two such words, so "teatro" alone never matches)."""
+    wa = {w for w in va.split() if len(w) >= 4}
+    wb = {w for w in vb.split() if len(w) >= 4}
+    short, long_ = (wa, wb) if len(wa) <= len(wb) else (wb, wa)
+    return len(short) >= 2 and short <= long_
+
+
 def same_event(a: dict, b: dict) -> bool:
     if a["start_date"] != b["start_date"]:
         return False
@@ -294,9 +309,16 @@ def same_event(a: dict, b: dict) -> bool:
     contained = (ta in tb or tb in ta) and min(len(ta), len(tb)) >= 6
     venue_match = (not a["_nv"] or not b["_nv"] or a["_nv"] == b["_nv"]
                    or (min(len(a["_nv"]), len(b["_nv"])) >= 5 and (a["_nv"] in b["_nv"] or b["_nv"] in a["_nv"]))
-                   or difflib.SequenceMatcher(None, a["_nv"], b["_nv"]).ratio() > 0.6)
+                   or difflib.SequenceMatcher(None, a["_nv"], b["_nv"]).ratio() > 0.6
+                   or venue_words_match(a["_nv"], b["_nv"]))
     if venue_match and (sim >= 0.82 or contained):
         return True
+    # Same session (same time, both named venues that match) and the same title before the subtitle, which
+    # each source writes its own way. Strict on purpose: a duplicate is better than a lost event.
+    if (a["has_time"] and b["has_time"] and a["start"] == b["start"] and a["_nv"] and b["_nv"] and venue_match):
+        ba, bb = base_title(a["title"]), base_title(b["title"])
+        if ba == bb and len(ba.split()) >= 2 and len(ba) >= 8:
+            return True
     # Editorial headlines ("Panda Bear e Sonic Boom apresentam A ? of WHEN no Rivoli") vs the venue's own
     # title ("Panda Bear & Sonic Boom / A ? of WHEN"): same day, same known venue, and every word of the
     # shorter title found in the longer one.
