@@ -15,6 +15,11 @@ python3 ingest.py --cached   # rebuild from data/raw.json without fetching (to t
 python3 -m http.server 8791  # then open http://localhost:8791
 ```
 
+## Where it is published
+
+- **https://livez.art/eventos/**: the main address. `scripts/publish-livez.sh` copies `index.html` into the Livez repo (`ruicarest/cartaz`, GitHub Pages on livez.art) as `eventos/index.html`, and pushes only that file. Run it after changing `index.html`. Data changes need no publish, because the page reads Supabase when it loads.
+- https://ruicarest.github.io/agenda-porto/: this repo's own GitHub Pages copy. It also serves `data/events.json`, which the livez.art page uses if Supabase is unreachable.
+
 ## Daily refresh
 
 A launchd job runs `scripts/refresh.sh` every day at 06:30. If the Mac is asleep then, it runs on wake. The output goes to `data/refresh.log`.
